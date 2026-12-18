@@ -67,7 +67,7 @@
         <li><b>Small samples.</b> Sixty conversations per condition give intervals of about ±12 points. Six paired tests per model are reported without correction for multiple comparisons.</li>
         <li><b>Two models, one run each.</b> Temperature 0 and a fixed seed; other models or prompts may behave differently.</li>
         <li><b>The strategies are simple baselines.</b> The summary is the first sentence of each message, not a written summary; relevance is word overlap, not embeddings.</li>
-        <li><b>The question-only baseline is not pure chance.</b> Preferring a cheaper restaurant is a sensible default, so a model that guesses can beat 1 in 8.</li>
+        <li><b>The price is a cue.</b> Restaurants within the budget are all cheaper than the others, so picking the cheapest option is right 22% of the time with no fact at all. The question-only baseline is not pure chance, and the perfect-reader reference is too low when the budget is the missing fact.</li>
       </ul>
       <p>Method, numbers and the scripts that regenerate them are in the <a href="https://github.com/1rh7/context-budget#readme">README</a>.</p>
     </section>

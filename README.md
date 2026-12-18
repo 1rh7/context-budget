@@ -89,8 +89,9 @@ My token estimate (1.33 tokens per word plus 4 per message) was within 2% and 4%
 - **Synthetic conversations, one task.** Twelve filler topics, three kinds of fact, three phrasings. Real conversations are messier, and facts get corrected or contradicted.
 - **Small samples.** Sixty conversations per condition give intervals of about ±12 points. Six paired tests per model are reported without correction for multiple comparisons.
 - **Two models, one run each.** Other models, prompts or quantisations may behave differently.
-- **The question-only baseline is not pure chance.** Preferring a cheaper restaurant is a sensible default, so a model that guesses can beat 1 in 8. qwen3:1.7b rarely picked an over-budget option even without knowing the budget.
+- **The price is a cue, so "perfect reader" is too pessimistic when the budget is missing.** Restaurants within the budget are all cheaper than the others. On the 300 conversations, picking the cheapest option is right 22% of the time with no fact at all, against the 12.5% the perfect-reader column assumes. qwen3:1.7b rarely picked an over-budget option even without knowing the budget, and its 33% with the question alone is consistent with this cue.
 - **"Kept" is a string match.** It says the words are present, not that they are understood.
+- **Reasoning allowed here, not in the follow-up.** This experiment lets the model think before answering; [knows-it-forgot](https://github.com/1rh7/knows-it-forgot) forces an immediate letter. Accuracies are not comparable across the two.
 
 ## What I would do next
 
@@ -111,6 +112,10 @@ node experiments/summarise.mjs                    # paired tests + results/resul
 ```
 
 Then open `index.html` (no build step, no dependencies). Raw answers for every conversation and condition are in `results/model-*.json`.
+
+## Corrections
+
+**2026-12-18.** The limitation on the question-only baseline now gives the measured size of the price cue (22% by picking the cheapest option) and states that the perfect-reader reference is too low when the budget is the missing fact. No number in the tables changed.
 
 ## Related work I am aware of
 
