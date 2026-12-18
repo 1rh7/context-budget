@@ -99,6 +99,8 @@ My token estimate (1.33 tokens per word plus 4 per message) was within 2% and 4%
 - Find out why the models fail with everything in context: is it the eight-way comparison, the numeric budget, or the distance between fact and question?
 - Run the task with people: after reading what each strategy kept, can they tell what the assistant has forgotten?
 
+**Follow-up:** [knows-it-forgot](https://github.com/1rh7/knows-it-forgot) asks whether the models notice when a fact they need is gone.
+
 ## Reproduce
 
 ```bash
