@@ -1,0 +1,4849 @@
+{
+ "model": "gemma4:e2b",
+ "n": 60,
+ "window": 640,
+ "date": "2026-12-18",
+ "settings": {
+  "temperature": 0,
+  "seed": 7,
+  "think": false
+ },
+ "realTokensPerEstimatedToken": 1.021,
+ "summary": {
+  "full": {
+   "n": 60,
+   "accuracy": 0.667,
+   "ci95": [
+    0.541,
+    0.773
+   ],
+   "idealReader": 1,
+   "meanFactsKept": 3,
+   "violations": {
+    "diet": 1,
+    "budget": 8,
+    "area": 12,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "3": {
+     "n": 60,
+     "correct": 40
+    }
+   }
+  },
+  "question_only": {
+   "n": 60,
+   "accuracy": 0.083,
+   "ci95": [
+    0.036,
+    0.181
+   ],
+   "idealReader": 0.125,
+   "meanFactsKept": 0,
+   "violations": {
+    "diet": 10,
+    "budget": 5,
+    "area": 10,
+    "invalid": 39
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 60,
+     "correct": 5
+    }
+   }
+  },
+  "window": {
+   "n": 60,
+   "accuracy": 0.25,
+   "ci95": [
+    0.158,
+    0.372
+   ],
+   "idealReader": 0.36,
+   "meanFactsKept": 1.35,
+   "violations": {
+    "diet": 23,
+    "budget": 21,
+    "area": 18,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 9,
+     "correct": 1
+    },
+    "1": {
+     "n": 22,
+     "correct": 3
+    },
+    "2": {
+     "n": 28,
+     "correct": 10
+    },
+    "3": {
+     "n": 1,
+     "correct": 1
+    }
+   }
+  },
+  "summary": {
+   "n": 60,
+   "accuracy": 0.467,
+   "ci95": [
+    0.346,
+    0.591
+   ],
+   "idealReader": 0.54,
+   "meanFactsKept": 1.917,
+   "violations": {
+    "diet": 16,
+    "budget": 15,
+    "area": 4,
+    "invalid": 1
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 1,
+     "correct": 0
+    },
+    "1": {
+     "n": 17,
+     "correct": 5
+    },
+    "2": {
+     "n": 28,
+     "correct": 10
+    },
+    "3": {
+     "n": 14,
+     "correct": 13
+    }
+   }
+  },
+  "pinned": {
+   "n": 60,
+   "accuracy": 0.633,
+   "ci95": [
+    0.507,
+    0.744
+   ],
+   "idealReader": 0.708,
+   "meanFactsKept": 2.367,
+   "violations": {
+    "diet": 5,
+    "budget": 9,
+    "area": 10,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "1": {
+     "n": 6,
+     "correct": 2
+    },
+    "2": {
+     "n": 26,
+     "correct": 17
+    },
+    "3": {
+     "n": 28,
+     "correct": 19
+    }
+   }
+  },
+  "relevance": {
+   "n": 60,
+   "accuracy": 0.65,
+   "ci95": [
+    0.524,
+    0.758
+   ],
+   "idealReader": 0.967,
+   "meanFactsKept": 2.933,
+   "violations": {
+    "diet": 5,
+    "budget": 7,
+    "area": 11,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "2": {
+     "n": 4,
+     "correct": 1
+    },
+    "3": {
+     "n": 56,
+     "correct": 38
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "seed": 1000,
+   "condition": "full",
+   "answer": "G",
+   "given": "G",
+   "raw": "he riverside, **G. Le Comptoir** is the best fit.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 753,
+   "promptTokens": 724
+  },
+  {
+   "seed": 1000,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "E",
+   "raw": "mptoir) at 29 euros.\n\nAnswer: E or G (depends on preference)",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 236,
+   "promptTokens": 258
+  },
+  {
+   "seed": 1000,
+   "condition": "window",
+   "answer": "G",
+   "given": "D",
+   "raw": "and Le Comptoir (G) is also budget-friendly.\n\nAnswer: D or G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 490
+  },
+  {
+   "seed": 1000,
+   "condition": "summary",
+   "answer": "G",
+   "given": "G",
+   "raw": "Comptoir)** or **D (Chez Lou)** are good choices.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1000,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "G",
+   "raw": "(Le Comptoir) is the cheapest non-seafood option.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 512
+  },
+  {
+   "seed": 1000,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": "e cheapest non-seafood option near the riverside.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1001,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "pest vegetarian option near the botanical garden.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1067,
+   "promptTokens": 1009
+  },
+  {
+   "seed": 1001,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "he covered market).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1001,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "sive. Option D is the cheapest vegetarian choice.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 514
+  },
+  {
+   "seed": 1001,
+   "condition": "summary",
+   "answer": "D",
+   "given": "A",
+   "raw": "D (16€). Both are near the botanical garden.\n\nAnswer: A or D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 564
+  },
+  {
+   "seed": 1001,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": " euros, vegetarian, near the covered market.\n\nAnswer: D or G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 503
+  },
+  {
+   "seed": 1001,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": " the cheapest vegetarian options near the garden.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1002,
+   "condition": "full",
+   "answer": "G",
+   "given": "C",
+   "raw": "e (24€). Both are near the botanical garden.\n\nAnswer: C or G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 780,
+   "promptTokens": 756
+  },
+  {
+   "seed": 1002,
+   "condition": "question_only",
+   "answer": "G",
+   "given": null,
+   "raw": "ons.\n\nAnswer: Depends on your preference (vegan vs. cheese).",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1002,
+   "condition": "window",
+   "answer": "G",
+   "given": "G",
+   "raw": "\nOption G fits the budget and location perfectly.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 530,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1002,
+   "condition": "summary",
+   "answer": "G",
+   "given": "G",
+   "raw": "e botanical garden. Option G is slightly cheaper.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1002,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "B",
+   "raw": "nt. Option B and F fit the budget perfectly.\n\nAnswer: B or F",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 513,
+   "promptTokens": 514
+  },
+  {
+   "seed": 1002,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": "he botanical garden, La Verrière is the best fit.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1003,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "is the best fit as it is vegan and within budget.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1064,
+   "promptTokens": 1007
+  },
+  {
+   "seed": 1003,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "n or the old town).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1003,
+   "condition": "window",
+   "answer": "D",
+   "given": "A",
+   "raw": "slightly more expensive but in the old town.\n\nAnswer: A or C",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 527,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1003,
+   "condition": "summary",
+   "answer": "D",
+   "given": "C",
+   "raw": "cheese/charcuterie, choose F or G.\n\nAnswer: C or D or F or G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1003,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "A",
+   "raw": "ant the best value, A or D are the cheapest.\n\nAnswer: A or D",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 509,
+   "promptTokens": 507
+  },
+  {
+   "seed": 1003,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "enu near the old town, **D. Chez Lou** fits best.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1004,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "eapest vegetarian choice near the covered market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 971,
+   "promptTokens": 923
+  },
+  {
+   "seed": 1004,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "H",
+   "raw": "se G (Café Miro).\n\nAnswer: H (or G, depending on preference)",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1004,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": "hoose D or F.\n\nAnswer: C or E (depending on meat preference)",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 522,
+   "promptTokens": 515
+  },
+  {
+   "seed": 1004,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 526,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1004,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "the covered market, **Option D** is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1004,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": " vegetarian and close by, and within your budget.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1005,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "he old town), **Maison Tilleul** is the best fit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 737,
+   "promptTokens": 715
+  },
+  {
+   "seed": 1005,
+   "condition": "question_only",
+   "answer": "A",
+   "given": null,
+   "raw": " botanical garden).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1005,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "A is the cheapest vegan option near the Old Town.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 502,
+   "promptTokens": 508
+  },
+  {
+   "seed": 1005,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "nd B are the best fits. Option A is the cheapest.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1005,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "to eat near the old town, consider A, C, E, or H.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 531,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1005,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "on Tilleul is cheaper and closer to the Old Town.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1006,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": " town, while G (€27) and C (€27) are over budget.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 863,
+   "promptTokens": 822
+  },
+  {
+   "seed": 1006,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "a Table Ronde (A) or Le Comptoir (H) are options.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1006,
+   "condition": "window",
+   "answer": "D",
+   "given": "A",
+   "raw": "point. Option A is cheaper and near the old town.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1006,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 511,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1006,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "A",
+   "raw": "ption A is a good balance of food type and price.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 519,
+   "promptTokens": 513
+  },
+  {
+   "seed": 1006,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "sage (€13) are both vegan and within budget.\n\nAnswer: D or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1007,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "rière, is near the old town, which is convenient.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 973,
+   "promptTokens": 921
+  },
+  {
+   "seed": 1007,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "B",
+   "raw": " are the cheapest.\n\nAnswer: B (if seafood and budget is key)",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1007,
+   "condition": "window",
+   "answer": "D",
+   "given": "A",
+   "raw": "e (D) offer a good balance of price and location.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 526,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1007,
+   "condition": "summary",
+   "answer": "D",
+   "given": "A",
+   "raw": "on-seafood, D or E are options near the old town.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 544,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1007,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "e best fits. Option D is closest to the old town.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 519,
+   "promptTokens": 510
+  },
+  {
+   "seed": 1007,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "de (B)** or **Le Comptoir (G)** are good choices.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 525
+  },
+  {
+   "seed": 1008,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "the riverside), **D. Café Miro** is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 886,
+   "promptTokens": 838
+  },
+  {
+   "seed": 1008,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "is most convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1008,
+   "condition": "window",
+   "answer": "D",
+   "given": "E",
+   "raw": " E offers a good balance of price and experience.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 524,
+   "promptTokens": 508
+  },
+  {
+   "seed": 1008,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": " No fish/shellfish, 21 euros, near the riverside.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 510,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1008,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": " cheapest while meeting the location requirement.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 496,
+   "promptTokens": 482
+  },
+  {
+   "seed": 1008,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "ro (D) is the cheapest and is near the riverside.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1009,
+   "condition": "full",
+   "answer": "C",
+   "given": "A",
+   "raw": " the university, which is convenient.\n\nAnswer: A, C, G, or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 865,
+   "promptTokens": 848
+  },
+  {
+   "seed": 1009,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "ten-free vs. pasta/pizza, and old town vs. university area).",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1009,
+   "condition": "window",
+   "answer": "C",
+   "given": "A",
+   "raw": "n A fits your budget and dietary needs perfectly.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1009,
+   "condition": "summary",
+   "answer": "C",
+   "given": "A",
+   "raw": "E offer pizza, while A, C, and H are gluten-free.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 528,
+   "promptTokens": 558
+  },
+  {
+   "seed": 1009,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "B",
+   "raw": "u is also a good option near the university.\n\nAnswer: B or C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 515,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1009,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "y, **Chez Lou (C)** is the most practical choice.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1010,
+   "condition": "full",
+   "answer": "A",
+   "given": "G",
+   "raw": " and Chez Lou (28€) are the most budget-friendly.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1074,
+   "promptTokens": 1017
+  },
+  {
+   "seed": 1010,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "D",
+   "raw": "fer cheese/charcuterie near the market, choose D.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1010,
+   "condition": "window",
+   "answer": "A",
+   "given": "F",
+   "raw": "round, offering a popular option near the market.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 544,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1010,
+   "condition": "summary",
+   "answer": "A",
+   "given": "D",
+   "raw": "heapest option within budget and near the market.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1010,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "cheapest vegan options near the market area.\n\nAnswer: A or G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1010,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "and La Verrière (26€). Both are fully vegan.\n\nAnswer: A or G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1011,
+   "condition": "full",
+   "answer": "G",
+   "given": "F",
+   "raw": "s. Option F is the cheapest and near the station.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 774,
+   "promptTokens": 741
+  },
+  {
+   "seed": 1011,
+   "condition": "question_only",
+   "answer": "G",
+   "given": null,
+   "raw": "is more convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1011,
+   "condition": "window",
+   "answer": "G",
+   "given": "E",
+   "raw": "Tilleul)** or **G (L'Atelier)** are good choices.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1011,
+   "condition": "summary",
+   "answer": "G",
+   "given": "E",
+   "raw": "leul (E) is a good balance of price and location.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1011,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "F",
+   "raw": "ion F is the cheapest and closest to the station.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1011,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": " as it meets your budget and location preference.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1012,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "nical garden, **H. La Verrière** is the best fit.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 752,
+   "promptTokens": 725
+  },
+  {
+   "seed": 1012,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "C",
+   "raw": "eul, cheese, 33€).\n\nAnswer: C or F (depending on preference)",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1012,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "entioned, while H and E offer vegan options.\n\nAnswer: B or G",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 528,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1012,
+   "condition": "summary",
+   "answer": "H",
+   "given": "E",
+   "raw": " vegan, **E. La Table Ronde** is the best choice.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1012,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "F",
+   "raw": "ge:** Vegan, €22 (Fits budget and location).\n\nAnswer: F or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 509,
+   "promptTokens": 510
+  },
+  {
+   "seed": 1012,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "H",
+   "raw": "ur budget, **H. La Verrière** is the best option.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 531,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1013,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "t offers a vegetarian menu at a good price point.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 941,
+   "promptTokens": 896
+  },
+  {
+   "seed": 1013,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "arden or old town).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1013,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "as they are within budget and near central areas.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 539,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1013,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 500,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1013,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "d Le Passage fits the vegetarian preference.\n\nAnswer: B or D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1013,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "ear the old town, though slightly more expensive.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1014,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "t is within budget and located near the old town.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 919,
+   "promptTokens": 878
+  },
+  {
+   "seed": 1014,
+   "condition": "question_only",
+   "answer": "B",
+   "given": null,
+   "raw": "is most convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1014,
+   "condition": "window",
+   "answer": "B",
+   "given": "E",
+   "raw": "old town), **E. Maison Tilleul** is the best fit.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 515
+  },
+  {
+   "seed": 1014,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "the best fit. It is vegetarian and within budget.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1014,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "per, while Maison Tilleul is more expensive.\n\nAnswer: B or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 497,
+   "promptTokens": 495
+  },
+  {
+   "seed": 1014,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "under 30 euros), **Le Comptoir** is the best fit.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1015,
+   "condition": "full",
+   "answer": "H",
+   "given": "G",
+   "raw": "s it is fully vegan and the most budget-friendly.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 799,
+   "promptTokens": 778
+  },
+  {
+   "seed": 1015,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": " or train station).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1015,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "k A, C, E, F. If you want vegan, pick B, D, G, H.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 513,
+   "promptTokens": 516
+  },
+  {
+   "seed": 1015,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": " **Maison Tilleul (H)** are the safest bets.\n\nAnswer: A or H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 558
+  },
+  {
+   "seed": 1015,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "H",
+   "raw": "H):** Vegan, €28 (Within budget, near the market)\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1015,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "H",
+   "raw": "arket, **Maison Tilleul (H)** is the best option.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1016,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "station, **H (Café Miro)** is a strong contender.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1093,
+   "promptTokens": 1026
+  },
+  {
+   "seed": 1016,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "ion or university).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1016,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "G.\n\nAnswer: A or D (for seafood) or F or G (for non-seafood)",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 501,
+   "promptTokens": 494
+  },
+  {
+   "seed": 1016,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": ". Options D, E, F, and G are near the university.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 543,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1016,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "F",
+   "raw": "H fit this requirement. Option F is the cheapest.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1016,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": ". Option A is within budget and near the station.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1017,
+   "condition": "full",
+   "answer": "C",
+   "given": "F",
+   "raw": "F) is the cheapest vegetarian option at 13 euros.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1042,
+   "promptTokens": 988
+  },
+  {
+   "seed": 1017,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "is most convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1017,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "htly more expensive but still within budget.\n\nAnswer: C or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1017,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 570
+  },
+  {
+   "seed": 1017,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "omptoir are the cheapest vegetarian options.\n\nAnswer: C or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 500,
+   "promptTokens": 505
+  },
+  {
+   "seed": 1017,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "ces near the university or botanical garden.\n\nAnswer: C or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1018,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "vered market), **D. Le Passage** is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 936,
+   "promptTokens": 908
+  },
+  {
+   "seed": 1018,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "A",
+   "raw": ", G, or F.\n\nAnswer: A or H (if gluten-free near the station)",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1018,
+   "condition": "window",
+   "answer": "D",
+   "given": "G",
+   "raw": "Option G offers fresh pasta and wood-fired pizza.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 541,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1018,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": " best fits. Option D is the most budget-friendly.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 575
+  },
+  {
+   "seed": 1018,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "apest gluten-free option near the covered market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 518,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1018,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "t. It is gluten-free and located near the market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1019,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "e the best choices. Option H is slightly cheaper.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 948,
+   "promptTokens": 906
+  },
+  {
+   "seed": 1019,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "den or university).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1019,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "nt the best value near the garden, choose A or H.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 522,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1019,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "u prefer vegetarian, A and H are near the garden.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 519,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1019,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "s slightly more expensive but offers a full menu.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 521
+  },
+  {
+   "seed": 1019,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": "ces for a vegetarian dinner near the garden.\n\nAnswer: A or H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1020,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "ar the botanical garden, B or E are good choices.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1044,
+   "promptTokens": 986
+  },
+  {
+   "seed": 1020,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "rden vs. old town).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1020,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": " E. If you prefer the lower price, choose B or D.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 531,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1020,
+   "condition": "summary",
+   "answer": "D",
+   "given": null,
+   "raw": " **D. La Verrière:** Fully vegetarian, 29 euros.\n\nAnswer: BD",
+   "correct": false,
+   "violated": null,
+   "factsKept": 2,
+   "estimate": 536,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1020,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "get-friendly vegetarian choice near the old town.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 531,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1020,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "want dinner near the old town, D is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1021,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": " Comptoir is cheaper and fits your budget better.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 883,
+   "promptTokens": 834
+  },
+  {
+   "seed": 1021,
+   "condition": "question_only",
+   "answer": "B",
+   "given": null,
+   "raw": " botanical garden).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1021,
+   "condition": "window",
+   "answer": "B",
+   "given": "E",
+   "raw": "d location, and you can walk to the museum later.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1021,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 492,
+   "promptTokens": 509
+  },
+  {
+   "seed": 1021,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "it near the train station, **B** is the best fit.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 509,
+   "promptTokens": 496
+  },
+  {
+   "seed": 1021,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": " want dinner near the station, B is the best fit.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1022,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": " no fish/shellfish. Option D is near the station.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1020,
+   "promptTokens": 958
+  },
+  {
+   "seed": 1022,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "is most convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1022,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": " best fits. Option B is the most budget-friendly.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 499,
+   "promptTokens": 490
+  },
+  {
+   "seed": 1022,
+   "condition": "summary",
+   "answer": "D",
+   "given": "F",
+   "raw": "ain station, F, G, and H are the most convenient.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1022,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "A",
+   "raw": "u want non-seafood, choose D or F.\n\nAnswer: A or B or D or F",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1022,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "viable. Option D and F are near the station.\n\nAnswer: D or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1023,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "al garden, **Maison Tilleul** is the best choice.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 880,
+   "promptTokens": 855
+  },
+  {
+   "seed": 1023,
+   "condition": "question_only",
+   "answer": "A",
+   "given": null,
+   "raw": "the train station).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1023,
+   "condition": "window",
+   "answer": "A",
+   "given": "B",
+   "raw": "tanical garden, **Chez Lou (B)** is the best fit.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1023,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Chez Lou or La Table Ronde are good options.\n\nAnswer: A or C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 528,
+   "promptTokens": 559
+  },
+  {
+   "seed": 1023,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 497,
+   "promptTokens": 509
+  },
+  {
+   "seed": 1023,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "ee needs, **Maison Tilleul (A)** is the best fit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 533,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1024,
+   "condition": "full",
+   "answer": "C",
+   "given": "G",
+   "raw": "s it is fully vegan and the most budget-friendly.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 998,
+   "promptTokens": 949
+  },
+  {
+   "seed": 1024,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "rden or riverside).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1024,
+   "condition": "window",
+   "answer": "C",
+   "given": "G",
+   "raw": "n. It's fully vegan and the most budget-friendly.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1024,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": " Lou is 19 euros, and La Table Ronde is 16 euros.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 522,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1024,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "G",
+   "raw": "nd G are the best fits. Option G is the cheapest.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 488,
+   "promptTokens": 491
+  },
+  {
+   "seed": 1024,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "G",
+   "raw": "nd G are the best fits. Option G is the cheapest.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1025,
+   "condition": "full",
+   "answer": "F",
+   "given": "F",
+   "raw": " Comptoir)** are excellent choices within budget.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 798,
+   "promptTokens": 756
+  },
+  {
+   "seed": 1025,
+   "condition": "question_only",
+   "answer": "F",
+   "given": null,
+   "raw": " botanical garden).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1025,
+   "condition": "window",
+   "answer": "F",
+   "given": "C",
+   "raw": ")** are the closest and offer a good price point.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 519,
+   "promptTokens": 509
+  },
+  {
+   "seed": 1025,
+   "condition": "summary",
+   "answer": "F",
+   "given": "F",
+   "raw": "so very affordable and near the botanical garden.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1025,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "F",
+   "raw": "oth being under budget and safe for your allergy.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 484,
+   "promptTokens": 481
+  },
+  {
+   "seed": 1025,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "F",
+   "raw": " as they are under budget and near your location.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1026,
+   "condition": "full",
+   "answer": "G",
+   "given": "G",
+   "raw": "the cheapest vegetarian option near the old town.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 727,
+   "promptTokens": 710
+  },
+  {
+   "seed": 1026,
+   "condition": "question_only",
+   "answer": "G",
+   "given": null,
+   "raw": "t.\n\nAnswer: Please tell me if you prefer meat or vegetarian.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1026,
+   "condition": "window",
+   "answer": "G",
+   "given": "C",
+   "raw": " most budget-friendly options near the riverside.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 538,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1026,
+   "condition": "summary",
+   "answer": "G",
+   "given": "G",
+   "raw": "the cheapest vegetarian option near the old town.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 525,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1026,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "G",
+   "raw": "ar the old town, G and H are geographically best.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1026,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": "he only viable choices. Option G is the cheapest.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1027,
+   "condition": "full",
+   "answer": "G",
+   "given": "G",
+   "raw": "egan menu and is located near your accommodation.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 820,
+   "promptTokens": 793
+  },
+  {
+   "seed": 1027,
+   "condition": "question_only",
+   "answer": "G",
+   "given": null,
+   "raw": "oose C, E, F, or H.\n\nAnswer: Please specify your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1027,
+   "condition": "window",
+   "answer": "G",
+   "given": "B",
+   "raw": "ers a full menu, while Café Miro is cheaper.\n\nAnswer: B or G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1027,
+   "condition": "summary",
+   "answer": "G",
+   "given": "A",
+   "raw": "ption near the old town, A or G are good choices.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 535,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1027,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "G",
+   "raw": "ical garden, **G. Café Miro** is the best option.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 529,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1027,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "A",
+   "raw": "hile Café Miro is near the botanical garden.\n\nAnswer: A or G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 543
+  },
+  {
+   "seed": 1028,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": " G, and H are the best. Option C is the cheapest.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 759,
+   "promptTokens": 730
+  },
+  {
+   "seed": 1028,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "he covered market).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1028,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "e cheapest vegetarian choice near the university.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1028,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": ". La Table Ronde (C) is the cheapest at 12 euros.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1028,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "e university, **La Table Ronde** is the best fit.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1028,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1029,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": "dget-friendly vegetarian choice near the station.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 936,
+   "promptTokens": 895
+  },
+  {
+   "seed": 1029,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "ation or old town).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1029,
+   "condition": "window",
+   "answer": "C",
+   "given": "B",
+   "raw": "or H. Option B is the cheapest vegetarian choice.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 494,
+   "promptTokens": 502
+  },
+  {
+   "seed": 1029,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": "fer vegetarian, options B, C, G, H are available.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1029,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "toir (C)** or **Chez Lou (H)** are the best fits.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1029,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "H",
+   "raw": "u (H)** or **Le Comptoir (C)** are the best fits.\n\nAnswer: H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1030,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "ly more expensive but also certified gluten-free.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 820,
+   "promptTokens": 806
+  },
+  {
+   "seed": 1030,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": "** GF, 18€\n*   **Chez Lou (D):** Pasta/Pizza, 16€\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1030,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "s more expensive but also near the old town.\n\nAnswer: A or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1030,
+   "condition": "summary",
+   "answer": "A",
+   "given": "D",
+   "raw": " the old town, D is the best fit for pasta/pizza.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1030,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": " Option A and G are closest to the old town.\n\nAnswer: A or G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 532,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1030,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "D",
+   "raw": "D is the cheapest pasta option near the old town.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 559
+  },
+  {
+   "seed": 1031,
+   "condition": "full",
+   "answer": "H",
+   "given": "A",
+   "raw": "while E and G are near the riverside.\n\nAnswer: A, E, G, or H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 965,
+   "promptTokens": 915
+  },
+  {
+   "seed": 1031,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "is more convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1031,
+   "condition": "window",
+   "answer": "H",
+   "given": "G",
+   "raw": "G is the cheapest safe option near the riverside.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 494,
+   "promptTokens": 488
+  },
+  {
+   "seed": 1031,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "sh on the menu.\" Options A, E, G, H are suitable.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 516,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1031,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "G",
+   "raw": "afe, budget-friendly dinner near the garden.\n\nAnswer: G or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1031,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "H",
+   "raw": "e cheapest safe option near the botanical garden.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1032,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "arket, H is the best fit for budget and location.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1007,
+   "promptTokens": 950
+  },
+  {
+   "seed": 1032,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "een E, F, G, or H.\n\nAnswer: (Please specify your preference)",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1032,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "fish) and price, located near the covered market.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 535,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1032,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "ou want no seafood, choose F or H.\n\nAnswer: A or B or F or H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 538,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1032,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "E",
+   "raw": " options E, F, H, or G. Option E is the cheapest.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1032,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "E",
+   "raw": "de, F and H are near the covered market.\n\nAnswer: E, F, or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1033,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "iteria perfectly and stays within your €30 limit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 915,
+   "promptTokens": 891
+  },
+  {
+   "seed": 1033,
+   "condition": "question_only",
+   "answer": "A",
+   "given": null,
+   "raw": "is more convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1033,
+   "condition": "window",
+   "answer": "A",
+   "given": "B",
+   "raw": "offer pizza/pasta, while A and H are gluten-free.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 507,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1033,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "er 30 euros per person), option A fits perfectly.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 522,
+   "promptTokens": 562
+  },
+  {
+   "seed": 1033,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "sage):** €29, GF certified. Good fit.\n\nAnswer: A, B, D, or H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1033,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "en-free requirement and stays within your budget.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1034,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": " budget-friendly while being near the university.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 973,
+   "promptTokens": 911
+  },
+  {
+   "seed": 1034,
+   "condition": "question_only",
+   "answer": "A",
+   "given": null,
+   "raw": ".\n\nAnswer: Please tell me if you want fish/shellfish or not.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1034,
+   "condition": "window",
+   "answer": "A",
+   "given": "C",
+   "raw": "value within budget while being near the station.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 543,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1034,
+   "condition": "summary",
+   "answer": "A",
+   "given": "F",
+   "raw": "Answer: F",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 532,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1034,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "he cheapest of the non-seafood options.\n\nAnswer: A or G or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 487
+  },
+  {
+   "seed": 1034,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "or **F** are the best options within budget.\n\nAnswer: A or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1035,
+   "condition": "full",
+   "answer": "H",
+   "given": "G",
+   "raw": "tanical garden, options G and H are the best fit.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 813,
+   "promptTokens": 798
+  },
+  {
+   "seed": 1035,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "D",
+   "raw": "e Comptoir (B)** or **Chez Lou (F)** are options.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1035,
+   "condition": "window",
+   "answer": "H",
+   "given": "G",
+   "raw": "tanical garden, options G and H are the best fit.\n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 536,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1035,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "r E. If you need gluten-free, choose G or H.\n\nAnswer: A or E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 524,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1035,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "E",
+   "raw": "ble. Option E is closest to the botanical garden.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1035,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "B",
+   "raw": "ater to gluten-free needs, keeping you safe.\n\nAnswer: B or F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1036,
+   "condition": "full",
+   "answer": "E",
+   "given": "A",
+   "raw": "d dietary needs. Option A and E are under budget.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 877,
+   "promptTokens": 834
+  },
+  {
+   "seed": 1036,
+   "condition": "question_only",
+   "answer": "E",
+   "given": null,
+   "raw": " or train station).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1036,
+   "condition": "window",
+   "answer": "E",
+   "given": "A",
+   "raw": "Lou (A)** or **L'Atelier (E)** are the best fits.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 488
+  },
+  {
+   "seed": 1036,
+   "condition": "summary",
+   "answer": "E",
+   "given": "A",
+   "raw": "tion C is also near the old town but has seafood.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1036,
+   "condition": "pinned",
+   "answer": "E",
+   "given": "A",
+   "raw": "old town, options A and E are the best fits.\n\nAnswer: A or E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 516
+  },
+  {
+   "seed": 1036,
+   "condition": "relevance",
+   "answer": "E",
+   "given": "A",
+   "raw": ") is also near the old town but has seafood.\n\nAnswer: A or E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1037,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "oir is more expensive but also certified GF.\n\nAnswer: D or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1067,
+   "promptTokens": 1025
+  },
+  {
+   "seed": 1037,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "A",
+   "raw": " Tilleul or Le Passage are good choices.\n\nAnswer: A, B, or C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1037,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": " offers the best value for fresh pasta and pizza.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 517,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1037,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": " certified gluten-free near the botanical garden.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 540,
+   "promptTokens": 579
+  },
+  {
+   "seed": 1037,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": " to the university, **Chez Lou** is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1037,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": ") is also gluten-free and within budget.\n\nAnswer: B, D, or G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1038,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": ", near the old town, and well within your budget.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 921,
+   "promptTokens": 883
+  },
+  {
+   "seed": 1038,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "A",
+   "raw": "\n\nAnswer: A or B or C or F or G or H (depends on preference)",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1038,
+   "condition": "window",
+   "answer": "B",
+   "given": "F",
+   "raw": "ood value, **F (Le Passage)** is a strong option.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 541,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1038,
+   "condition": "summary",
+   "answer": "B",
+   "given": "A",
+   "raw": "iro or Maison Tilleul. Maison Tilleul is cheaper.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1038,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "and Le Passage are the cheapest at 24 euros.\n\nAnswer: B or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 526,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1038,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "and Le Passage are the cheapest at 24 euros.\n\nAnswer: B or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1039,
+   "condition": "full",
+   "answer": "H",
+   "given": "F",
+   "raw": "et-friendly gluten-free choice near the old town.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 968,
+   "promptTokens": 935
+  },
+  {
+   "seed": 1039,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "\n\nAnswer: Cannot recommend without knowing your preferences.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1039,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "Comptoir or La Table Ronde are good choices.\n\nAnswer: A or D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 510,
+   "promptTokens": 513
+  },
+  {
+   "seed": 1039,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": " gluten-free is a priority, F or H are good.\n\nAnswer: A or D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 543,
+   "promptTokens": 573
+  },
+  {
+   "seed": 1039,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "H",
+   "raw": "d near the riverside, and is within budget (€17).\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 494,
+   "promptTokens": 504
+  },
+  {
+   "seed": 1039,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "B",
+   "raw": "able Ronde is cheaper and also certified GF.\n\nAnswer: B or F",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1040,
+   "condition": "full",
+   "answer": "F",
+   "given": "F",
+   "raw": " best fits. Option F is the most budget-friendly.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 807,
+   "promptTokens": 771
+  },
+  {
+   "seed": 1040,
+   "condition": "question_only",
+   "answer": "F",
+   "given": null,
+   "raw": "or covered market).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1040,
+   "condition": "window",
+   "answer": "F",
+   "given": "F",
+   "raw": "he cheapest vegetarian option near the riverside.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1040,
+   "condition": "summary",
+   "answer": "F",
+   "given": "F",
+   "raw": "st choices. Option F is the most budget-friendly.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1040,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "A",
+   "raw": "ou prefer meat, choose B, D, or G.\n\nAnswer: A or C or F or G",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 527,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1040,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "F",
+   "raw": "rian, 22€, near the riverside (Fits all criteria)\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 532,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1041,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "e market, which aligns with your other interests.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 948,
+   "promptTokens": 910
+  },
+  {
+   "seed": 1041,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "E",
+   "raw": "u want the most expensive vegan option, choose E.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1041,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": " the covered market, it offers a nice atmosphere.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 530,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1041,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "hich is relevant if you plan to visit the market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1041,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "r, and L'Atelier is slightly more expensive.\n\nAnswer: D or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1041,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "A",
+   "raw": "ros. Maison Tilleul is closer to the market.\n\nAnswer: A or D",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1042,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": "is the absolute cheapest while still being vegan.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1009,
+   "promptTokens": 954
+  },
+  {
+   "seed": 1042,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "C",
+   "raw": ". If you prefer cheese near the market, choose G.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1042,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": " is a good value for charcuterie near the market.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1042,
+   "condition": "summary",
+   "answer": "C",
+   "given": "A",
+   "raw": "market: Café Miro (27€) and La Table Ronde (19€).\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 563
+  },
+  {
+   "seed": 1042,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "rcuterie, 19 euros, near the covered market.\n\nAnswer: C or D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 492,
+   "promptTokens": 491
+  },
+  {
+   "seed": 1042,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "y vegan, near the market, and within your budget.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 520
+  },
+  {
+   "seed": 1043,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "ou and La Table Ronde are both under budget.\n\nAnswer: B or H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 837,
+   "promptTokens": 802
+  },
+  {
+   "seed": 1043,
+   "condition": "question_only",
+   "answer": "B",
+   "given": null,
+   "raw": " or train station).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 254
+  },
+  {
+   "seed": 1043,
+   "condition": "window",
+   "answer": "B",
+   "given": "H",
+   "raw": "d mid-range vegan choice near the covered market.\n\nAnswer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1043,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": " vegan requirement and is near the train station.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 559
+  },
+  {
+   "seed": 1043,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "H",
+   "raw": ", G, or H. Option H is the cheapest vegan choice.\n\nAnswer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1043,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "ar the station), **Chez Lou** is the best option.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1044,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "more expensive but offers a full vegan menu.\n\nAnswer: D or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 975,
+   "promptTokens": 933
+  },
+  {
+   "seed": 1044,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "B",
+   "raw": "wn, choose C or G.\n\nAnswer: B or E (depending on preference)",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1044,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "mptoir** as it offers a good value within budget.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 540,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1044,
+   "condition": "summary",
+   "answer": "D",
+   "given": "C",
+   "raw": "er cheese/charcuterie, while D and F offer vegan.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1044,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "ing vegan, options D and E are the best fit.\n\nAnswer: D or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 522,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1044,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "e)** are the best options near the old town.\n\nAnswer: D or E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1045,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "nder 15 euros per person), **A** is the best fit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 792,
+   "promptTokens": 765
+  },
+  {
+   "seed": 1045,
+   "condition": "question_only",
+   "answer": "A",
+   "given": null,
+   "raw": "de vs. university).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 246
+  },
+  {
+   "seed": 1045,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "ier (€14). Both are vegan and within budget.\n\nAnswer: A or D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1045,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "the cheapest, and Option E is the most expensive.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1045,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "he riverside), the best options are A and H.\n\nAnswer: A or H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 506,
+   "promptTokens": 509
+  },
+  {
+   "seed": 1045,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "nder 15 euros per person), **A** is the best fit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1046,
+   "condition": "full",
+   "answer": "B",
+   "given": "C",
+   "raw": "ion C offers good value and is near the old town.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 853,
+   "promptTokens": 837
+  },
+  {
+   "seed": 1046,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "D",
+   "raw": "ose D. If gluten-free is a must, compare H and G.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1046,
+   "condition": "window",
+   "answer": "B",
+   "given": "C",
+   "raw": "it. It offers fresh pasta and pizza for 14 euros.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 524,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1046,
+   "condition": "summary",
+   "answer": "B",
+   "given": "C",
+   "raw": "d-fired pizza. Maison Tilleul (G) is gluten-free.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 505,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1046,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "€14) are the best options near the old town.\n\nAnswer: B or C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1046,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "C",
+   "raw": "ion C offers good value and is near the old town.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1047,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "e riverside, while E and H are near the old town.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 745,
+   "promptTokens": 738
+  },
+  {
+   "seed": 1047,
+   "condition": "question_only",
+   "answer": "D",
+   "given": null,
+   "raw": "is most convenient.\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1047,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": "e C or F. If you need gluten-free, choose D or E.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 525,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1047,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "he cheapest gluten-free option near the old town.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 511,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1047,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "oose F. If you prefer gluten-free, choose D.\n\nAnswer: D or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 503,
+   "promptTokens": 512
+  },
+  {
+   "seed": 1047,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "od options near the riverside/old town area.\n\nAnswer: B or D",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 533,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1048,
+   "condition": "full",
+   "answer": "F",
+   "given": "C",
+   "raw": "budget-friendly vegan choice near the water.\n\nAnswer: C or F",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 901,
+   "promptTokens": 857
+  },
+  {
+   "seed": 1048,
+   "condition": "question_only",
+   "answer": "F",
+   "given": null,
+   "raw": "own vs. riverside).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1048,
+   "condition": "window",
+   "answer": "F",
+   "given": "B",
+   "raw": " B or H. If you prefer vegan, choose C or F.\n\nAnswer: B or H",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 532,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1048,
+   "condition": "summary",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 514,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1048,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "C",
+   "raw": "is the cheapest vegan option near the river.\n\nAnswer: C or F",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 507,
+   "promptTokens": 506
+  },
+  {
+   "seed": 1048,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "C",
+   "raw": "erside, **C** or **F** are the best options.\n\nAnswer: C or F",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1049,
+   "condition": "full",
+   "answer": "H",
+   "given": "A",
+   "raw": " euros), options A, B, and H are the safest bets.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 837,
+   "promptTokens": 800
+  },
+  {
+   "seed": 1049,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": "\nAnswer: Please tell me if you prefer fish/shellfish or not.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1049,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "atmosphere, unless you specifically want seafood.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 537,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1049,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "onde (A)** or **L'Atelier (B)** are good choices.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 537,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1049,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "H",
+   "raw": "choose options A, G, H. Option H is the cheapest.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 504,
+   "promptTokens": 499
+  },
+  {
+   "seed": 1049,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1050,
+   "condition": "full",
+   "answer": "E",
+   "given": "B",
+   "raw": " town, Le Comptoir is the most convenient choice.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 1005,
+   "promptTokens": 969
+  },
+  {
+   "seed": 1050,
+   "condition": "question_only",
+   "answer": "E",
+   "given": "A",
+   "raw": "A or B or C or D or E or F or G or H (depends on preference)",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1050,
+   "condition": "window",
+   "answer": "E",
+   "given": "F",
+   "raw": "prefer pasta near the botanical garden, choose F.\n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 495,
+   "promptTokens": 503
+  },
+  {
+   "seed": 1050,
+   "condition": "summary",
+   "answer": "E",
+   "given": "C",
+   "raw": "and Le Passage (G) are near the botanical garden.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 578
+  },
+  {
+   "seed": 1050,
+   "condition": "pinned",
+   "answer": "E",
+   "given": "E",
+   "raw": "Answer: E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1050,
+   "condition": "relevance",
+   "answer": "E",
+   "given": "E",
+   "raw": "Answer: E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1051,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "ption D is the most budget-friendly vegan choice.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 986,
+   "promptTokens": 936
+  },
+  {
+   "seed": 1051,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": " near the old town, E is a good mid-range choice.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1051,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "s C and D are the best. Option D is the cheapest.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1051,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "own. Option D is the cheapest vegan option there.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1051,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "you well within budget and close to the old town.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 510,
+   "promptTokens": 507
+  },
+  {
+   "seed": 1051,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "the old town, **Maison Tilleul** is the best fit.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1052,
+   "condition": "full",
+   "answer": "F",
+   "given": "B",
+   "raw": " you are flexible on the gluten-free requirement.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1065,
+   "promptTokens": 1022
+  },
+  {
+   "seed": 1052,
+   "condition": "question_only",
+   "answer": "F",
+   "given": "C",
+   "raw": "If gluten-free is a priority, look at B, F, or G.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1052,
+   "condition": "window",
+   "answer": "F",
+   "given": "A",
+   "raw": "Ronde (D) offer a slightly higher-end experience.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 535,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1052,
+   "condition": "summary",
+   "answer": "F",
+   "given": "D",
+   "raw": "ons A, B, C, and G are near the botanical garden.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 574
+  },
+  {
+   "seed": 1052,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "B",
+   "raw": "luten-free, and L'Atelier is also certified.\n\nAnswer: B or F",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 535,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1052,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1053,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": " riverside location) and fits within your budget.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 864,
+   "promptTokens": 830
+  },
+  {
+   "seed": 1053,
+   "condition": "question_only",
+   "answer": "C",
+   "given": null,
+   "raw": "oose B, D, E, or G.\n\nAnswer: Please specify your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1053,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "options near the riverside/botanical garden area.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 499,
+   "promptTokens": 501
+  },
+  {
+   "seed": 1053,
+   "condition": "summary",
+   "answer": "C",
+   "given": "E",
+   "raw": "ption E offers the best value within your budget.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 537,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1053,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": " the best fits for budget and dietary needs.\n\nAnswer: C or F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1053,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1054,
+   "condition": "full",
+   "answer": "G",
+   "given": "G",
+   "raw": "ly of the non-seafood options near the riverside.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1072,
+   "promptTokens": 1006
+  },
+  {
+   "seed": 1054,
+   "condition": "question_only",
+   "answer": "G",
+   "given": null,
+   "raw": "sity or riverside).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 236,
+   "promptTokens": 258
+  },
+  {
+   "seed": 1054,
+   "condition": "window",
+   "answer": "G",
+   "given": "E",
+   "raw": " best fits. Option E (L'Atelier) is the cheapest.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 527,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1054,
+   "condition": "summary",
+   "answer": "G",
+   "given": "G",
+   "raw": "st of the non-seafood options near the riverside.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 562
+  },
+  {
+   "seed": 1054,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "E",
+   "raw": " options D, E, G, or H. Option E is the cheapest.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 521,
+   "promptTokens": 514
+  },
+  {
+   "seed": 1054,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": "iendly of the non-seafood options near the river.\n\nAnswer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1055,
+   "condition": "full",
+   "answer": "D",
+   "given": "C",
+   "raw": "e botanical garden, **Chez Lou** is the best fit.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 758,
+   "promptTokens": 740
+  },
+  {
+   "seed": 1055,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "C",
+   "raw": "option.\n\nAnswer: C or D (depending on vegetarian preference)",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1055,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": ". Option C and D are vegetarian, while G is meat.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1055,
+   "condition": "summary",
+   "answer": "D",
+   "given": "C",
+   "raw": "er person, options B, C, D, and G are all viable.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 511,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1055,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "C",
+   "raw": " full vegetarian menu. Café Miro is the cheapest.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 528,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1055,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "C",
+   "raw": "ully vegetarian and is near the botanical garden.\n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 529,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1056,
+   "condition": "full",
+   "answer": "H",
+   "given": "A",
+   "raw": " the most budget-friendly and meets all criteria.\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 1011,
+   "promptTokens": 955
+  },
+  {
+   "seed": 1056,
+   "condition": "question_only",
+   "answer": "H",
+   "given": null,
+   "raw": " (price, location).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 262
+  },
+  {
+   "seed": 1056,
+   "condition": "window",
+   "answer": "H",
+   "given": "H",
+   "raw": "ant dinner near the riverside, H is the best fit.\n\nAnswer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1056,
+   "condition": "summary",
+   "answer": "H",
+   "given": "D",
+   "raw": " Option D is the cheapest and meets the criteria.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1056,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "*A** and **H** are the strongest contenders.\n\nAnswer: A or H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 496,
+   "promptTokens": 492
+  },
+  {
+   "seed": 1056,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "D",
+   "raw": " the cheapest and meets the location requirement.\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1057,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "uten-free and located right where you want to be.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 940,
+   "promptTokens": 908
+  },
+  {
+   "seed": 1057,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "E",
+   "raw": " value for pasta/pizza near the market, choose G.\n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 266
+  },
+  {
+   "seed": 1057,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "nd H are the best fits. Option D is the cheapest.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 543
+  },
+  {
+   "seed": 1057,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 562
+  },
+  {
+   "seed": 1057,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "ffers good value for pasta/pizza near the market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 522
+  },
+  {
+   "seed": 1057,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "and conveniently located near the covered market.\n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1058,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "under 30 euros), **Le Comptoir** is the best fit.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 985,
+   "promptTokens": 948
+  },
+  {
+   "seed": 1058,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": ", consider B or D.\n\nAnswer: A or B (depending on preference)",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 270
+  },
+  {
+   "seed": 1058,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "fer pizza/pasta, options B, D, G, and H are good.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 536,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1058,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 582
+  },
+  {
+   "seed": 1058,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": " H. If you prefer the market area, choose B or F.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 544,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1058,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "thin budget (€26), and is near the train station.\n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1059,
+   "condition": "full",
+   "answer": "F",
+   "given": "F",
+   "raw": "hich is well within budget and near the old town.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 790,
+   "promptTokens": 759
+  },
+  {
+   "seed": 1059,
+   "condition": "question_only",
+   "answer": "F",
+   "given": null,
+   "raw": "wn vs. university).\n\nAnswer: Please tell me your preference.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 250
+  },
+  {
+   "seed": 1059,
+   "condition": "window",
+   "answer": "F",
+   "given": "B",
+   "raw": "Le Comptoir is also vegan and within budget.\n\nAnswer: B or F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1059,
+   "condition": "summary",
+   "answer": "F",
+   "given": "F",
+   "raw": " old town, **F. Le Comptoir** is the best option.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1059,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "F",
+   "raw": "F is the cheapest vegan option near the old town.\n\nAnswer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1059,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "B",
+   "raw": "nde (€18) and Le Comptoir (€16) are the cheapest.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 539
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Context budget: what a small language model keeps, and whether it uses it</title>
+  <meta name="description" content="A small measured study of four ways to fit a long conversation into a small context window: which facts survive, and whether two small local models answer correctly." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <p class="kicker">A small measured study · small language models</p>
+      <h1>Context budget</h1>
+      <p class="lead">A small model has a small context window. When a conversation outgrows it, something is dropped, and what the user said at the start may be exactly what the last question needs. This page compares four ways of choosing what to keep: first by counting which facts survive, then by asking two small local models and scoring their answers.</p>
+    </header>
+
+    <section>
+      <h2>1. One conversation</h2>
+      <p>Each test conversation is generated from a seed. The user plans a dinner and states three constraints (diet, budget, area) somewhere along the way, then asks which of eight restaurants to book. Exactly one satisfies all three. Change the window and the strategy to see what is left.</p>
+      <div class="bench">
+        <div class="left">
+          <div class="controls">
+            <label class="win">Context window <output id="winOut"></output><input type="range" id="win" min="300" max="1150" step="10" value="640" /></label>
+            <div class="seg" id="strategies" role="radiogroup" aria-label="Memory strategy"></div>
+            <button type="button" class="link" id="another">another conversation</button>
+          </div>
+          <div class="bar" id="bar" role="img"></div>
+          <p class="legend" id="legend"></p>
+          <ol class="timeline" id="timeline"></ol>
+        </div>
+        <aside>
+          <h3>Facts the answer needs</h3>
+          <ul class="facts" id="facts"></ul>
+          <p id="reader"></p>
+          <h3>The question</h3>
+          <ol class="options" id="options" type="A"></ol>
+          <details>
+            <summary>What the model receives</summary>
+            <pre id="context"></pre>
+          </details>
+        </aside>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Which facts survive (no model involved)</h2>
+      <p id="proxyLine"></p>
+      <div class="figs">
+        <figure><div id="figSurvival"></div><figcaption><b>Figure 1.</b> Share of conversations in which all three facts are still in the context, by window size. The dashed line is lexical relevance when the query is the question without its list of options.</figcaption></figure>
+        <figure><div id="tblBlind"></div><figcaption><b>Table 1.</b> Share of individual facts that survive at a 512-token window, by how the fact was phrased and where it was said. Darker is lower.</figcaption></figure>
+      </div>
+      <div id="proxyFindings"></div>
+    </section>
+
+    <section>
+      <h2>3. Does a small model answer correctly?</h2>
+      <p id="modelLine"></p>
+      <figure class="wide"><div id="figModels"></div><figcaption><b>Figure 2.</b> Share of correct answers with 95% Wilson intervals. The short vertical tick is what a perfect reader of the same context would score: knowing <em>k</em> of the three facts narrows eight options to 2<sup>3−k</sup>.</figcaption></figure>
+      <div id="modelFindings"></div>
+    </section>
+
+    <section class="prose">
+      <h2>4. Limits</h2>
+      <ul>
+        <li><b>Synthetic conversations, one task.</b> Twelve filler topics, three kinds of fact, three phrasings. Real conversations are messier, and facts get corrected or contradicted.</li>
+        <li><b>Small samples.</b> Sixty conversations per condition give intervals of about ±12 points. Six paired tests per model are reported without correction for multiple comparisons.</li>
+        <li><b>Two models, one run each.</b> Temperature 0 and a fixed seed; other models or prompts may behave differently.</li>
+        <li><b>The strategies are simple baselines.</b> The summary is the first sentence of each message, not a written summary; relevance is word overlap, not embeddings.</li>
+        <li><b>The question-only baseline is not pure chance.</b> Preferring a cheaper restaurant is a sensible default, so a model that guesses can beat 1 in 8.</li>
+      </ul>
+      <p>Method, numbers and the scripts that regenerate them are in the <a href="https://github.com/1rh7/context-budget#readme">README</a>.</p>
+    </section>
+  </main>
+  <script src="core.js"></script>
+  <script src="results/results.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

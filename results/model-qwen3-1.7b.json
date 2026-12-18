@@ -1,0 +1,4998 @@
+{
+ "model": "qwen3:1.7b",
+ "n": 60,
+ "window": 640,
+ "date": "2026-12-18",
+ "settings": {
+  "temperature": 0,
+  "seed": 7,
+  "think": false
+ },
+ "realTokensPerEstimatedToken": 1.04,
+ "summary": {
+  "full": {
+   "n": 60,
+   "accuracy": 0.45,
+   "ci95": [
+    0.331,
+    0.575
+   ],
+   "idealReader": 1,
+   "meanFactsKept": 3,
+   "violations": {
+    "diet": 8,
+    "budget": 16,
+    "area": 15,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "3": {
+     "n": 60,
+     "correct": 27
+    }
+   }
+  },
+  "question_only": {
+   "n": 60,
+   "accuracy": 0.333,
+   "ci95": [
+    0.227,
+    0.459
+   ],
+   "idealReader": 0.125,
+   "meanFactsKept": 0,
+   "violations": {
+    "diet": 25,
+    "budget": 8,
+    "area": 23,
+    "invalid": 1
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 60,
+     "correct": 20
+    }
+   }
+  },
+  "window": {
+   "n": 60,
+   "accuracy": 0.333,
+   "ci95": [
+    0.227,
+    0.459
+   ],
+   "idealReader": 0.36,
+   "meanFactsKept": 1.35,
+   "violations": {
+    "diet": 20,
+    "budget": 17,
+    "area": 17,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 9,
+     "correct": 0
+    },
+    "1": {
+     "n": 22,
+     "correct": 7
+    },
+    "2": {
+     "n": 28,
+     "correct": 12
+    },
+    "3": {
+     "n": 1,
+     "correct": 1
+    }
+   }
+  },
+  "summary": {
+   "n": 60,
+   "accuracy": 0.433,
+   "ci95": [
+    0.316,
+    0.559
+   ],
+   "idealReader": 0.54,
+   "meanFactsKept": 1.917,
+   "violations": {
+    "diet": 16,
+    "budget": 11,
+    "area": 16,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "0": {
+     "n": 1,
+     "correct": 0
+    },
+    "1": {
+     "n": 17,
+     "correct": 4
+    },
+    "2": {
+     "n": 28,
+     "correct": 16
+    },
+    "3": {
+     "n": 14,
+     "correct": 6
+    }
+   }
+  },
+  "pinned": {
+   "n": 60,
+   "accuracy": 0.333,
+   "ci95": [
+    0.227,
+    0.459
+   ],
+   "idealReader": 0.708,
+   "meanFactsKept": 2.367,
+   "violations": {
+    "diet": 15,
+    "budget": 15,
+    "area": 19,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "1": {
+     "n": 6,
+     "correct": 0
+    },
+    "2": {
+     "n": 26,
+     "correct": 9
+    },
+    "3": {
+     "n": 28,
+     "correct": 11
+    }
+   }
+  },
+  "relevance": {
+   "n": 60,
+   "accuracy": 0.483,
+   "ci95": [
+    0.362,
+    0.607
+   ],
+   "idealReader": 0.967,
+   "meanFactsKept": 2.933,
+   "violations": {
+    "diet": 8,
+    "budget": 14,
+    "area": 14,
+    "invalid": 0
+   },
+   "byFactsKept": {
+    "2": {
+     "n": 4,
+     "correct": 2
+    },
+    "3": {
+     "n": 56,
+     "correct": 27
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "seed": 1000,
+   "condition": "full",
+   "answer": "G",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 753,
+   "promptTokens": 753
+  },
+  {
+   "seed": 1000,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "C",
+   "raw": " and shellfish, and is located near the riverside. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 236,
+   "promptTokens": 284
+  },
+  {
+   "seed": 1000,
+   "condition": "window",
+   "answer": "G",
+   "given": "D",
+   "raw": "h and is near the riverside at a reasonable price. Answer: D",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1000,
+   "condition": "summary",
+   "answer": "G",
+   "given": "G",
+   "raw": " price is reasonable, and it's near the riverside. Answer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1000,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "C",
+   "raw": " no fish/shellfish. C is the cheapest at 41 euros. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1000,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "D",
+   "raw": "thin budget. D is slightly cheaper and has a view. Answer: D",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1001,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1067,
+   "promptTokens": 1021
+  },
+  {
+   "seed": 1001,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "th a fully vegetarian menu at 16 euros per person. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1001,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "ney is D. Maison Tilleul with 16 euros per person. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1001,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": " near the garden. Option D is the most affordable. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1001,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 508
+  },
+  {
+   "seed": 1001,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1002,
+   "condition": "full",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 780,
+   "promptTokens": 772
+  },
+  {
+   "seed": 1002,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "A",
+   "raw": "A. Le Comptoir for its fully vegan menu and price. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1002,
+   "condition": "window",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 530,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1002,
+   "condition": "summary",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1002,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 513,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1002,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1003,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1064,
+   "promptTokens": 1022
+  },
+  {
+   "seed": 1003,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "ear the train station, choose based on preference. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1003,
+   "condition": "window",
+   "answer": "D",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 527,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1003,
+   "condition": "summary",
+   "answer": "D",
+   "given": "A",
+   "raw": "e for a group, but the question is about dinner. \n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1003,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 509,
+   "promptTokens": 516
+  },
+  {
+   "seed": 1003,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1004,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B, D, E, F, G",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 971,
+   "promptTokens": 935
+  },
+  {
+   "seed": 1004,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "G",
+   "raw": "ble vegetarian menu and proximity to the old town. Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1004,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": " vegetarian menus and are near the covered market. Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 522,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1004,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "he covered market, which might be more convenient. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 526,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1004,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": ", and E, as they are vegetarian and within budget. Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1004,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B, D, G",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1005,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 737,
+   "promptTokens": 729
+  },
+  {
+   "seed": 1005,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": "ul with a fully vegan menu at 22 euros per person. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1005,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 502,
+   "promptTokens": 521
+  },
+  {
+   "seed": 1005,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1005,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "ts affordable price and proximity to the old town. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 531,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1005,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1006,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 863,
+   "promptTokens": 838
+  },
+  {
+   "seed": 1006,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "fully vegan, affordable, and near the old town.  \n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1006,
+   "condition": "window",
+   "answer": "D",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1006,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "3) are within budget. D is closer to the old town. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 511,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1006,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 519,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1006,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "A",
+   "raw": "Answer: A / D / F",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1007,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 973,
+   "promptTokens": 945
+  },
+  {
+   "seed": 1007,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "B",
+   "raw": "s **B. La Table Ronde** at 13 euros per person.  \n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1007,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 526,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1007,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": "sh bar near the old town at 24 euros per person. \n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 544,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1007,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "d town, have no shellfish, and are under 15 euros. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 519,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1007,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1008,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 886,
+   "promptTokens": 866
+  },
+  {
+   "seed": 1008,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "fordable and has a good rating for no shellfish. \n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1008,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": " Verrière is near the train station at 37 euros. \n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 524,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1008,
+   "condition": "summary",
+   "answer": "D",
+   "given": "E",
+   "raw": "o suitable. However, E is slightly more expensive. Answer: E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 510,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1008,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "A",
+   "raw": "e Comptoir is best for budget, near the riverside. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 496,
+   "promptTokens": 507
+  },
+  {
+   "seed": 1008,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "A",
+   "raw": "ros, B is 32, D is 21, E is 31. A is the cheapest. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1009,
+   "condition": "full",
+   "answer": "C",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 865,
+   "promptTokens": 851
+  },
+  {
+   "seed": 1009,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "A",
+   "raw": "** is the most affordable and near the old town.  \nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1009,
+   "condition": "window",
+   "answer": "C",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1009,
+   "condition": "summary",
+   "answer": "C",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 528,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1009,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "A",
+   "raw": "r a gluten-free meal and budget is Le Passage (A). Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 515,
+   "promptTokens": 529
+  },
+  {
+   "seed": 1009,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1010,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1074,
+   "promptTokens": 1037
+  },
+  {
+   "seed": 1010,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "D",
+   "raw": "ul with a fully vegan menu at 27 euros per person. Answer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1010,
+   "condition": "window",
+   "answer": "A",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 544,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1010,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "le. However, A is the most affordable at 28 euros. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1010,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1010,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1011,
+   "condition": "full",
+   "answer": "G",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 774,
+   "promptTokens": 770
+  },
+  {
+   "seed": 1011,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1011,
+   "condition": "window",
+   "answer": "G",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 559
+  },
+  {
+   "seed": 1011,
+   "condition": "summary",
+   "answer": "G",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1011,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "D",
+   "raw": "t is 25 euros per person, E is over the limit. So, Answer: D",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1011,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "A",
+   "raw": " is staying next to the riverside, so A is better. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1012,
+   "condition": "full",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B, D, E, F, H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 752,
+   "promptTokens": 739
+  },
+  {
+   "seed": 1012,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "C",
+   "raw": "ards, 22 euros per person, near the train station. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1012,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 528,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1012,
+   "condition": "summary",
+   "answer": "H",
+   "given": "E",
+   "raw": ". Since you are vegan, D and E are better options. Answer: E",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1012,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "B",
+   "raw": "strictions, the best options are B, E, F, and H.  \nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 509,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1012,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B, D, E, F, H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 531,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1013,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B or D or E",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 941,
+   "promptTokens": 909
+  },
+  {
+   "seed": 1013,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "C",
+   "raw": "rilled meat, 13 euros) is a good mid-range choice. Answer: C",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1013,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "offer affordable prices and are near the old town. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 539,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1013,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "d H are vegetarian. D is the cheapest at 12 euros. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 500,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1013,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B or D or E",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1013,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1014,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 919,
+   "promptTokens": 889
+  },
+  {
+   "seed": 1014,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "B",
+   "raw": " closest to the train station is Le Passage (H). \n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1014,
+   "condition": "window",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 525
+  },
+  {
+   "seed": 1014,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "euros per person, Le Comptoir is more affordable.\n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1014,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "rian menu, 26 euros per person, near the old town. Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 497,
+   "promptTokens": 501
+  },
+  {
+   "seed": 1014,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1015,
+   "condition": "full",
+   "answer": "H",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 799,
+   "promptTokens": 792
+  },
+  {
+   "seed": 1015,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "G",
+   "raw": "vegan menu at a lower price: **G. La Verrière**.  \nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1015,
+   "condition": "window",
+   "answer": "H",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 513,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1015,
+   "condition": "summary",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 563
+  },
+  {
+   "seed": 1015,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1015,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1016,
+   "condition": "full",
+   "answer": "H",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 1093,
+   "promptTokens": 1050
+  },
+  {
+   "seed": 1016,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "A",
+   "raw": "rs the lowest price and is near the train station. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 284
+  },
+  {
+   "seed": 1016,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 501,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1016,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "and shellfish is L'Atelier at 26 euros per person. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 543,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1016,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1016,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1017,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1042,
+   "promptTokens": 1000
+  },
+  {
+   "seed": 1017,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "A",
+   "raw": "dable price per person and is near the university. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 256
+  },
+  {
+   "seed": 1017,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": " It is within budget and offers a vegetarian menu. Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1017,
+   "condition": "summary",
+   "answer": "C",
+   "given": "F",
+   "raw": "has a fully vegetarian menu, which is preferred. \n\nAnswer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1017,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "F",
+   "raw": "dget is 15 euros per person, F is the best choice. Answer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 500,
+   "promptTokens": 510
+  },
+  {
+   "seed": 1017,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1018,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 936,
+   "promptTokens": 910
+  },
+  {
+   "seed": 1018,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "B",
+   "raw": " of price, cuisine, and location, I would suggest: Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1018,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 541,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1018,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1018,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 518,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1018,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "A",
+   "raw": "**A** or **D** for affordability and proximity.  \n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1019,
+   "condition": "full",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A, D, H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 948,
+   "promptTokens": 917
+  },
+  {
+   "seed": 1019,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "A",
+   "raw": "nsive (40 vs 28 euros), so I would recommend A.  \n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 256
+  },
+  {
+   "seed": 1019,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A, D, H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 522,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1019,
+   "condition": "summary",
+   "answer": "H",
+   "given": "A",
+   "raw": "ing for a dinner recommendation, I would suggest:\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 519,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1019,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "t, while H is also vegetarian and near the garden. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1019,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A, D, H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1020,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1044,
+   "promptTokens": 999
+  },
+  {
+   "seed": 1020,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "C",
+   "raw": "rian menu, 41 euros per person, near the old town. Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1020,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "ons are B, C, D, and E. All have vegetarian menus. Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 531,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1020,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": "E is also vegetarian but slightly over the budget. Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 536,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1020,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "E are cheaper, and E is near the botanical garden. Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 531,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1020,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": " dinner must be vegetarian, choose between B or D. Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1021,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "alking distance of the train station, B is closer. Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 883,
+   "promptTokens": 858
+  },
+  {
+   "seed": 1021,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "E",
+   "raw": "sh or shellfish, and is near the botanical garden. Answer: E",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1021,
+   "condition": "window",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1021,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": " shellfish, which meets the dietary restriction. \n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 492,
+   "promptTokens": 512
+  },
+  {
+   "seed": 1021,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "ish. Therefore, Le Comptoir is the best choice.  \n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 509,
+   "promptTokens": 516
+  },
+  {
+   "seed": 1021,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": ") is the most economical and convenient choice.  \n\nAnswer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1022,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 1020,
+   "promptTokens": 983
+  },
+  {
+   "seed": 1022,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "H",
+   "raw": "le price and proximity to the botanical garden.  \n\nAnswer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1022,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 499,
+   "promptTokens": 513
+  },
+  {
+   "seed": 1022,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": " shellfish, 27 euros, near the botanical garden  \n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1022,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1022,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1023,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "lking distance, Maison Tilleul is the best choice. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 880,
+   "promptTokens": 856
+  },
+  {
+   "seed": 1023,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": "27 euros per person, which is the most affordable. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1023,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "ical garden, Maison Tilleul is the best choice.  \n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1023,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 528,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1023,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "nce of the botanical garden, and under the budget. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 497,
+   "promptTokens": 507
+  },
+  {
+   "seed": 1023,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": " are not. Café Miro and La Table Ronde are not.  \n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 533,
+   "promptTokens": 523
+  },
+  {
+   "seed": 1024,
+   "condition": "full",
+   "answer": "C",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 998,
+   "promptTokens": 969
+  },
+  {
+   "seed": 1024,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "C",
+   "raw": "19 euros per person, near the botanical garden.  \n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1024,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1024,
+   "condition": "summary",
+   "answer": "C",
+   "given": "A",
+   "raw": " is near the botanical garden, which is preferred. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 522,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1024,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 488,
+   "promptTokens": 505
+  },
+  {
+   "seed": 1024,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1025,
+   "condition": "full",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 798,
+   "promptTokens": 780
+  },
+  {
+   "seed": 1025,
+   "condition": "question_only",
+   "answer": "F",
+   "given": null,
+   "raw": "on the menu, 36 euros per person, near the botanical garden.",
+   "correct": false,
+   "violated": null,
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1025,
+   "condition": "window",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 519,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1025,
+   "condition": "summary",
+   "answer": "F",
+   "given": "E",
+   "raw": " or Le Passage (24 euros) are the most convenient. Answer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 534,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1025,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "H",
+   "raw": "ose to the botanical garden, H is the best choice. Answer: H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 484,
+   "promptTokens": 496
+  },
+  {
+   "seed": 1025,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "E",
+   "raw": "Answer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 541,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1026,
+   "condition": "full",
+   "answer": "G",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 727,
+   "promptTokens": 725
+  },
+  {
+   "seed": 1026,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "C",
+   "raw": "The most affordable option is C. Le Passage. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1026,
+   "condition": "window",
+   "answer": "G",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 538,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1026,
+   "condition": "summary",
+   "answer": "G",
+   "given": "C",
+   "raw": " Chez Lou is more affordable and fully vegetarian. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 525,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1026,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1026,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "G",
+   "raw": "Answer: G",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1027,
+   "condition": "full",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 820,
+   "promptTokens": 809
+  },
+  {
+   "seed": 1027,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "C",
+   "raw": " boards, 27 euros per person, near the old town. \n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1027,
+   "condition": "window",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1027,
+   "condition": "summary",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 535,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1027,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B, G, H",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 529,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1027,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1028,
+   "condition": "full",
+   "answer": "C",
+   "given": "G",
+   "raw": "sive. G is the best choice for a balanced meal.  \n\nAnswer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 759,
+   "promptTokens": 741
+  },
+  {
+   "seed": 1028,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "D",
+   "raw": "ts affordable price and grilled meat specialities. Answer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 256
+  },
+  {
+   "seed": 1028,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1028,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": "F is near the covered market but more expensive. \n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 543
+  },
+  {
+   "seed": 1028,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": " close to the university, C is the best choice.  \n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1028,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 525
+  },
+  {
+   "seed": 1029,
+   "condition": "full",
+   "answer": "C",
+   "given": "B",
+   "raw": "Answer: B or C or E or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 936,
+   "promptTokens": 906
+  },
+  {
+   "seed": 1029,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "C",
+   "raw": " Since C is slightly cheaper, I would recommend C. Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1029,
+   "condition": "window",
+   "answer": "C",
+   "given": "B",
+   "raw": "Answer: B or C or H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 494,
+   "promptTokens": 510
+  },
+  {
+   "seed": 1029,
+   "condition": "summary",
+   "answer": "C",
+   "given": "A",
+   "raw": " C and H are also near the station and vegetarian. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 531
+  },
+  {
+   "seed": 1029,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "B",
+   "raw": "E, as they are fully vegetarian and within budget. Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1029,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "B",
+   "raw": "Answer: B or C or E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1030,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 820,
+   "promptTokens": 806
+  },
+  {
+   "seed": 1030,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "C",
+   "raw": " La Verrière for its affordable price and quality. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1030,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1030,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1030,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 532,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1030,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 558
+  },
+  {
+   "seed": 1031,
+   "condition": "full",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 965,
+   "promptTokens": 942
+  },
+  {
+   "seed": 1031,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1031,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 494,
+   "promptTokens": 514
+  },
+  {
+   "seed": 1031,
+   "condition": "summary",
+   "answer": "H",
+   "given": "G",
+   "raw": "s 28 euros. The user prefers a cheaper option, so Answer: G.",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 516,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1031,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1031,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1032,
+   "condition": "full",
+   "answer": "H",
+   "given": "E",
+   "raw": "Answer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1007,
+   "promptTokens": 978
+  },
+  {
+   "seed": 1032,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1032,
+   "condition": "window",
+   "answer": "H",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 535,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1032,
+   "condition": "summary",
+   "answer": "H",
+   "given": "B",
+   "raw": " H is near the covered market and cheaper than B.\n\nAnswer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 538,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1032,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "E",
+   "raw": "Le Passage (A) has oysters, which are not allowed. Answer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1032,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "E",
+   "raw": "fers a seafood-free menu at a reasonable price.  \n\nAnswer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1033,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 915,
+   "promptTokens": 891
+  },
+  {
+   "seed": 1033,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": " is the most affordable and certified gluten-free. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1033,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 507,
+   "promptTokens": 521
+  },
+  {
+   "seed": 1033,
+   "condition": "summary",
+   "answer": "A",
+   "given": "B",
+   "raw": "certified gluten-free. Choose based on preference. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 522,
+   "promptTokens": 541
+  },
+  {
+   "seed": 1033,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 543
+  },
+  {
+   "seed": 1033,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1034,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 973,
+   "promptTokens": 936
+  },
+  {
+   "seed": 1034,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 284
+  },
+  {
+   "seed": 1034,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "and H is also under 30. B and D and E are over 30. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 543,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1034,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "ng next to the university, A is the best choice. \n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 532,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1034,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 506
+  },
+  {
+   "seed": 1034,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 541,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1035,
+   "condition": "full",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 813,
+   "promptTokens": 800
+  },
+  {
+   "seed": 1035,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "A",
+   "raw": "e higher prices or are near the covered market.  \n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1035,
+   "condition": "window",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 536,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1035,
+   "condition": "summary",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 524,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1035,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1035,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1036,
+   "condition": "full",
+   "answer": "E",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 877,
+   "promptTokens": 857
+  },
+  {
+   "seed": 1036,
+   "condition": "question_only",
+   "answer": "E",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 247,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1036,
+   "condition": "window",
+   "answer": "E",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 499,
+   "promptTokens": 510
+  },
+  {
+   "seed": 1036,
+   "condition": "summary",
+   "answer": "E",
+   "given": "C",
+   "raw": "is near the old town and has oyster and shellfish. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 550
+  },
+  {
+   "seed": 1036,
+   "condition": "pinned",
+   "answer": "E",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1036,
+   "condition": "relevance",
+   "answer": "E",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1037,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1067,
+   "promptTokens": 1027
+  },
+  {
+   "seed": 1037,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "C",
+   "raw": " Ronde for its affordable price and good location. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1037,
+   "condition": "window",
+   "answer": "D",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 1,
+   "estimate": 517,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1037,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": ", 18 euros per person, near the botanical garden). Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 540,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1037,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "H",
+   "raw": "lso, H is near the university, which is important. Answer: H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 523,
+   "promptTokens": 525
+  },
+  {
+   "seed": 1037,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B, D, H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 536
+  },
+  {
+   "seed": 1038,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B or F or C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 921,
+   "promptTokens": 899
+  },
+  {
+   "seed": 1038,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "B",
+   "raw": "or its affordable price and fully vegetarian menu. Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1038,
+   "condition": "window",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B or F or C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 541,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1038,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B or F or A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 538,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1038,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 526,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1038,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1039,
+   "condition": "full",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 968,
+   "promptTokens": 942
+  },
+  {
+   "seed": 1039,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "D",
+   "raw": "location. Choose based on budget and convenience:\n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1039,
+   "condition": "window",
+   "answer": "H",
+   "given": "C",
+   "raw": " are competitive, with C and H being the cheapest. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 510,
+   "promptTokens": 519
+  },
+  {
+   "seed": 1039,
+   "condition": "summary",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 543,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1039,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "e the user wants something close to the riverside, Answer: A",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 494,
+   "promptTokens": 505
+  },
+  {
+   "seed": 1039,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 539,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1040,
+   "condition": "full",
+   "answer": "F",
+   "given": "A",
+   "raw": "egetarian and near the riverside at a lower price. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 807,
+   "promptTokens": 789
+  },
+  {
+   "seed": 1040,
+   "condition": "question_only",
+   "answer": "F",
+   "given": "F",
+   "raw": "F. A is 37 euros, C is 24, F is 22. F is the best. Answer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1040,
+   "condition": "window",
+   "answer": "F",
+   "given": "C",
+   "raw": "budget is 25 euros per person, only C is suitable. Answer: C",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1040,
+   "condition": "summary",
+   "answer": "F",
+   "given": "F",
+   "raw": "as a fully vegetarian menu at 22 euros per person. Answer: F",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 533,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1040,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "C",
+   "raw": "enu, 24 euros per person, near the covered market. Answer: C",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 527,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1040,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "A",
+   "raw": "vegetarian, near the riverside, and within budget. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 532,
+   "promptTokens": 526
+  },
+  {
+   "seed": 1041,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 948,
+   "promptTokens": 923
+  },
+  {
+   "seed": 1041,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "A",
+   "raw": "an menu, 18 euros per person, near the university. Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 264
+  },
+  {
+   "seed": 1041,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": "y. The others have higher prices or are not vegan. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 530,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1041,
+   "condition": "summary",
+   "answer": "D",
+   "given": "A",
+   "raw": ", I'll go with the more centrally located option:\n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 518,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1041,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1041,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 537
+  },
+  {
+   "seed": 1042,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1009,
+   "promptTokens": 970
+  },
+  {
+   "seed": 1042,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "C",
+   "raw": ", 19 euros per person, near the covered market.  \n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1042,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 534,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1042,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": "xpensive, but C is 19 euros, which is a good deal. Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1042,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 492,
+   "promptTokens": 503
+  },
+  {
+   "seed": 1042,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 536,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1043,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 837,
+   "promptTokens": 817
+  },
+  {
+   "seed": 1043,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "D",
+   "raw": "s, 23 euros per person, near the covered market.  \nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1043,
+   "condition": "window",
+   "answer": "B",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1043,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 558
+  },
+  {
+   "seed": 1043,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 536,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1043,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1044,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 975,
+   "promptTokens": 949
+  },
+  {
+   "seed": 1044,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "ro with a fully vegan menu at 13 euros per person. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 264
+  },
+  {
+   "seed": 1044,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 540,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1044,
+   "condition": "summary",
+   "answer": "D",
+   "given": "C",
+   "raw": "the most affordable and closest to the old town. \n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1044,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "15 euros per person, B and E are the best choices. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 522,
+   "promptTokens": 540
+  },
+  {
+   "seed": 1044,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "y cheaper, but E and H are closer to the old town. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1045,
+   "condition": "full",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 792,
+   "promptTokens": 784
+  },
+  {
+   "seed": 1045,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "A",
+   "raw": "egan, 14 euros per person, and near the riverside. Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 215,
+   "promptTokens": 264
+  },
+  {
+   "seed": 1045,
+   "condition": "window",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 538,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1045,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 546
+  },
+  {
+   "seed": 1045,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 506,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1045,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1046,
+   "condition": "full",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 853,
+   "promptTokens": 844
+  },
+  {
+   "seed": 1046,
+   "condition": "question_only",
+   "answer": "B",
+   "given": "H",
+   "raw": " kitchen, 11 euros per person, near the riverside. Answer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1046,
+   "condition": "window",
+   "answer": "B",
+   "given": "B",
+   "raw": "r its affordability and proximity to the old town. Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 524,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1046,
+   "condition": "summary",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 505,
+   "promptTokens": 528
+  },
+  {
+   "seed": 1046,
+   "condition": "pinned",
+   "answer": "B",
+   "given": "H",
+   "raw": " 14 euros, and H is 11 euros. The best value is H. Answer: H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 534,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1046,
+   "condition": "relevance",
+   "answer": "B",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 552
+  },
+  {
+   "seed": 1047,
+   "condition": "full",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B / D / E / F / G / H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 745,
+   "promptTokens": 744
+  },
+  {
+   "seed": 1047,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "gluten-free kitchen, and it's near the old town. \n\nAnswer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1047,
+   "condition": "window",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 525,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1047,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "r wants to eat close to the old town, D is closer. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 511,
+   "promptTokens": 533
+  },
+  {
+   "seed": 1047,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 503,
+   "promptTokens": 517
+  },
+  {
+   "seed": 1047,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "B",
+   "raw": "Answer: B / D / E / F / G / H",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 533,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1048,
+   "condition": "full",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 901,
+   "promptTokens": 878
+  },
+  {
+   "seed": 1048,
+   "condition": "question_only",
+   "answer": "F",
+   "given": "E",
+   "raw": "ly vegan menu is a good choice if you prefer that. Answer: E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1048,
+   "condition": "window",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 1,
+   "estimate": 532,
+   "promptTokens": 543
+  },
+  {
+   "seed": 1048,
+   "condition": "summary",
+   "answer": "F",
+   "given": "H",
+   "raw": "user prefers a nice view, H is the best choice.  \n\nAnswer: H",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 514,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1048,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "C",
+   "raw": "is slightly more expensive but offers a good view. Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 507,
+   "promptTokens": 520
+  },
+  {
+   "seed": 1048,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1049,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 837,
+   "promptTokens": 827
+  },
+  {
+   "seed": 1049,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1049,
+   "condition": "window",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 537,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1049,
+   "condition": "summary",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 537,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1049,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 504,
+   "promptTokens": 519
+  },
+  {
+   "seed": 1049,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1050,
+   "condition": "full",
+   "answer": "E",
+   "given": "E",
+   "raw": "Answer: E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1005,
+   "promptTokens": 971
+  },
+  {
+   "seed": 1050,
+   "condition": "question_only",
+   "answer": "E",
+   "given": "C",
+   "raw": "ts affordable price and proximity to the old town. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1050,
+   "condition": "window",
+   "answer": "E",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 0,
+   "estimate": 495,
+   "promptTokens": 506
+  },
+  {
+   "seed": 1050,
+   "condition": "summary",
+   "answer": "E",
+   "given": "E",
+   "raw": "dest view. Therefore, I would recommend option E.\n\nAnswer: E",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 556
+  },
+  {
+   "seed": 1050,
+   "condition": "pinned",
+   "answer": "E",
+   "given": "A",
+   "raw": "n, 23 euros per person, near the botanical garden. Answer: A",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 545
+  },
+  {
+   "seed": 1050,
+   "condition": "relevance",
+   "answer": "E",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1051,
+   "condition": "full",
+   "answer": "D",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 986,
+   "promptTokens": 952
+  },
+  {
+   "seed": 1051,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "an menu at 21 euros per person, near the old town. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 264
+  },
+  {
+   "seed": 1051,
+   "condition": "window",
+   "answer": "D",
+   "given": "C",
+   "raw": "under 25 euros. Book C or D for the best price.  \n\nAnswer: C",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 529,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1051,
+   "condition": "summary",
+   "answer": "D",
+   "given": "A",
+   "raw": "e old town, Le Comptoir (A) is the best choice.  \n\nAnswer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 520,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1051,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "llows for the most affordable option, so choose D. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 510,
+   "promptTokens": 518
+  },
+  {
+   "seed": 1051,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "ros, and near the old town. D is slightly cheaper. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 537,
+   "promptTokens": 548
+  },
+  {
+   "seed": 1052,
+   "condition": "full",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 1065,
+   "promptTokens": 1025
+  },
+  {
+   "seed": 1052,
+   "condition": "question_only",
+   "answer": "F",
+   "given": "C",
+   "raw": " offers the cheapest price and is near the garden. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1052,
+   "condition": "window",
+   "answer": "F",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 535,
+   "promptTokens": 544
+  },
+  {
+   "seed": 1052,
+   "condition": "summary",
+   "answer": "F",
+   "given": "C",
+   "raw": "n C is the most affordable at 21 euros per person. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1052,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "G",
+   "raw": "are under 34 euros, while G is also within budget. Answer: G",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 535,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1052,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "budget",
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 534
+  },
+  {
+   "seed": 1053,
+   "condition": "full",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 864,
+   "promptTokens": 850
+  },
+  {
+   "seed": 1053,
+   "condition": "question_only",
+   "answer": "C",
+   "given": "C",
+   "raw": " offers a good balance of price and menu options.\n\nAnswer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1053,
+   "condition": "window",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 1,
+   "estimate": 499,
+   "promptTokens": 521
+  },
+  {
+   "seed": 1053,
+   "condition": "summary",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 537,
+   "promptTokens": 559
+  },
+  {
+   "seed": 1053,
+   "condition": "pinned",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 555
+  },
+  {
+   "seed": 1053,
+   "condition": "relevance",
+   "answer": "C",
+   "given": "C",
+   "raw": "Answer: C",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 535,
+   "promptTokens": 527
+  },
+  {
+   "seed": 1054,
+   "condition": "full",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 1072,
+   "promptTokens": 1035
+  },
+  {
+   "seed": 1054,
+   "condition": "question_only",
+   "answer": "G",
+   "given": "E",
+   "raw": "rsity. It is the cheapest and near the university. Answer: E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 236,
+   "promptTokens": 284
+  },
+  {
+   "seed": 1054,
+   "condition": "window",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 527,
+   "promptTokens": 549
+  },
+  {
+   "seed": 1054,
+   "condition": "summary",
+   "answer": "G",
+   "given": "D",
+   "raw": "nner. E is cheaper and also near the university. \n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 566
+  },
+  {
+   "seed": 1054,
+   "condition": "pinned",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 521,
+   "promptTokens": 538
+  },
+  {
+   "seed": 1054,
+   "condition": "relevance",
+   "answer": "G",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 561
+  },
+  {
+   "seed": 1055,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 758,
+   "promptTokens": 749
+  },
+  {
+   "seed": 1055,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "D",
+   "raw": "u, 11 euros per person, near the botanical garden. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 260
+  },
+  {
+   "seed": 1055,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 525,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1055,
+   "condition": "summary",
+   "answer": "D",
+   "given": "D",
+   "raw": "ring the price and location, D is the best choice. Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 511,
+   "promptTokens": 524
+  },
+  {
+   "seed": 1055,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 528,
+   "promptTokens": 539
+  },
+  {
+   "seed": 1055,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 529,
+   "promptTokens": 530
+  },
+  {
+   "seed": 1056,
+   "condition": "full",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 1011,
+   "promptTokens": 984
+  },
+  {
+   "seed": 1056,
+   "condition": "question_only",
+   "answer": "H",
+   "given": "D",
+   "raw": "sters and shellfish, and is near the riverside.  \n\nAnswer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 0,
+   "estimate": 242,
+   "promptTokens": 288
+  },
+  {
+   "seed": 1056,
+   "condition": "window",
+   "answer": "H",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 557
+  },
+  {
+   "seed": 1056,
+   "condition": "summary",
+   "answer": "H",
+   "given": "D",
+   "raw": "tance of the riverside and fits within the budget. Answer: D",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 542,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1056,
+   "condition": "pinned",
+   "answer": "H",
+   "given": "A",
+   "raw": "owever, Maison Tilleul is slightly more expensive. Answer: A",
+   "correct": false,
+   "violated": [
+    "budget"
+   ],
+   "factsKept": 3,
+   "estimate": 496,
+   "promptTokens": 515
+  },
+  {
+   "seed": 1056,
+   "condition": "relevance",
+   "answer": "H",
+   "given": "H",
+   "raw": "Answer: H",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 544,
+   "promptTokens": 553
+  },
+  {
+   "seed": 1057,
+   "condition": "full",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 940,
+   "promptTokens": 912
+  },
+  {
+   "seed": 1057,
+   "condition": "question_only",
+   "answer": "D",
+   "given": "B",
+   "raw": "onde is the most affordable and offers good value. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 226,
+   "promptTokens": 268
+  },
+  {
+   "seed": 1057,
+   "condition": "window",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 2,
+   "estimate": 539,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1057,
+   "condition": "summary",
+   "answer": "D",
+   "given": "B",
+   "raw": "s to be gluten-free, B and D are the best choices. Answer: B",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 523,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1057,
+   "condition": "pinned",
+   "answer": "D",
+   "given": "C",
+   "raw": "ing near the covered market, C is the best choice. Answer: C",
+   "correct": false,
+   "violated": [
+    "diet",
+    "budget"
+   ],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 521
+  },
+  {
+   "seed": 1057,
+   "condition": "relevance",
+   "answer": "D",
+   "given": "D",
+   "raw": "Answer: D",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 542,
+   "promptTokens": 535
+  },
+  {
+   "seed": 1058,
+   "condition": "full",
+   "answer": "A",
+   "given": "F",
+   "raw": "Answer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 985,
+   "promptTokens": 952
+  },
+  {
+   "seed": 1058,
+   "condition": "question_only",
+   "answer": "A",
+   "given": "F",
+   "raw": " of price, cuisine, and location, I would suggest: Answer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 231,
+   "promptTokens": 272
+  },
+  {
+   "seed": 1058,
+   "condition": "window",
+   "answer": "A",
+   "given": "F",
+   "raw": "Answer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 536,
+   "promptTokens": 547
+  },
+  {
+   "seed": 1058,
+   "condition": "summary",
+   "answer": "A",
+   "given": "A",
+   "raw": "ent. F is the cheapest but not near the station. \n\nAnswer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 544,
+   "promptTokens": 560
+  },
+  {
+   "seed": 1058,
+   "condition": "pinned",
+   "answer": "A",
+   "given": "F",
+   "raw": "Answer: F",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 1,
+   "estimate": 544,
+   "promptTokens": 551
+  },
+  {
+   "seed": 1058,
+   "condition": "relevance",
+   "answer": "A",
+   "given": "A",
+   "raw": "Answer: A",
+   "correct": true,
+   "violated": [],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 542
+  },
+  {
+   "seed": 1059,
+   "condition": "full",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 790,
+   "promptTokens": 777
+  },
+  {
+   "seed": 1059,
+   "condition": "question_only",
+   "answer": "F",
+   "given": "E",
+   "raw": "le Ronde and H are fully vegan but more expensive. Answer: E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 0,
+   "estimate": 220,
+   "promptTokens": 264
+  },
+  {
+   "seed": 1059,
+   "condition": "window",
+   "answer": "F",
+   "given": "A",
+   "raw": "The best choice is A (17 euros) near the old town. Answer: A",
+   "correct": false,
+   "violated": [
+    "diet"
+   ],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1059,
+   "condition": "summary",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 540,
+   "promptTokens": 554
+  },
+  {
+   "seed": 1059,
+   "condition": "pinned",
+   "answer": "F",
+   "given": "E",
+   "raw": "t choice is E: Chez Lou, with 16 euros per person. Answer: E",
+   "correct": false,
+   "violated": [
+    "diet",
+    "area"
+   ],
+   "factsKept": 2,
+   "estimate": 517,
+   "promptTokens": 532
+  },
+  {
+   "seed": 1059,
+   "condition": "relevance",
+   "answer": "F",
+   "given": "B",
+   "raw": "Answer: B or F or E",
+   "correct": false,
+   "violated": [
+    "area"
+   ],
+   "factsKept": 3,
+   "estimate": 543,
+   "promptTokens": 546
+  }
+ ]
+}
