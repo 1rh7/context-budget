@@ -19,7 +19,7 @@
   const contentWords = (text) => new Set((text.toLowerCase().match(/[a-zà-ÿ0-9'-]+/g) || []).filter((w) => w.length > 2 && !STOP.has(w)));
   const sentences = (text) => text.split(/(?<=[.!?])\s+/).filter(Boolean);
   const firstSentence = (text) => {
-    const w = sentences(text)[0].split(/\s+/);
+    const w = (sentences(text)[0] ?? "").split(/\s+/); // an empty message has no sentence
     return w.length > 16 ? w.slice(0, 16).join(" ") + "…" : w.join(" ");
   };
 

@@ -1,0 +1,1220 @@
+{
+ "generatedAt": "2026-12-19",
+ "data": "LongMemEval S, cleaned (xiaowu0162/longmemeval-cleaned, MIT)",
+ "questions": 470,
+ "evidenceMessages": 886,
+ "conversationTokens": {
+  "min": 99111,
+  "mean": 106555,
+  "max": 111608
+ },
+ "messagesPerHistory": 493,
+ "answerString": {
+  "questions": 136,
+  "alsoOutsideEvidence": 83
+ },
+ "windows": [
+  512,
+  2048,
+  8192
+ ],
+ "strategies": {
+  "window": {
+   "label": "Sliding window",
+   "perWindow": {
+    "512": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0,
+       "n": 822
+      },
+      "no": {
+       "rate": 0,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0,
+       "n": 28
+      }
+     }
+    },
+    "2048": {
+     "evidenceVerbatim": {
+      "rate": 0.007,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.004,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.018,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.007,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.007,
+       "n": 822
+      },
+      "no": {
+       "rate": 0,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.029,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.038,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.022,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.091,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0,
+       "n": 28
+      }
+     }
+    },
+    "8192": {
+     "evidenceVerbatim": {
+      "rate": 0.081,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.038,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.214,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.079,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.111,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.077,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.141,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.132,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.17,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.133,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.132,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.087,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.2,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.083,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.242,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.107,
+       "n": 28
+      }
+     }
+    }
+   }
+  },
+  "summary": {
+   "label": "First-sentence summary",
+   "perWindow": {
+    "512": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.045,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.119,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.047,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.019,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.046,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.031,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.022,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.019,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.067,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.009,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 1,
+       "n": 2
+      },
+      "beyond": {
+       "rate": 0.167,
+       "n": 6
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.022,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.042,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.036,
+       "n": 28
+      }
+     }
+    },
+    "2048": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.249,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.656,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.249,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.259,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.248,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.266,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.11,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.057,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.3,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.057,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 1,
+       "n": 9
+      },
+      "beyond": {
+       "rate": 0.103,
+       "n": 39
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.109,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.6,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.125,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.061,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.071,
+       "n": 28
+      }
+     }
+    },
+    "8192": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.914,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0.738,
+       "n": 290
+      },
+      "middle": {
+       "rate": 1,
+       "n": 259
+      },
+      "late": {
+       "rate": 1,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.915,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.907,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.915,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.906,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.338,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.189,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.9,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.179,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0.931,
+       "n": 29
+      },
+      "beyond": {
+       "rate": 0.188,
+       "n": 101
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.391,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.8,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.458,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.242,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.179,
+       "n": 28
+      }
+     }
+    }
+   }
+  },
+  "pinned": {
+   "label": "Pinned first-person facts",
+   "perWindow": {
+    "512": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.058,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.151,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.061,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.062,
+       "n": 822
+      },
+      "no": {
+       "rate": 0,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.066,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.075,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.067,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.066,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 1,
+       "n": 2
+      },
+      "beyond": {
+       "rate": 0.778,
+       "n": 9
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.065,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.042,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.152,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0,
+       "n": 28
+      }
+     }
+    },
+    "2048": {
+     "evidenceVerbatim": {
+      "rate": 0,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.272,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0.015,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.703,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.29,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.293,
+       "n": 822
+      },
+      "no": {
+       "rate": 0,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.316,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.264,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.267,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.33,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 1,
+       "n": 7
+      },
+      "beyond": {
+       "rate": 0.879,
+       "n": 33
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.348,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.6,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.333,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.455,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.036,
+       "n": 28
+      }
+     }
+    },
+    "8192": {
+     "evidenceVerbatim": {
+      "rate": 0.006,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0.903,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.004,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0.886,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0.931,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.911,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.968,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.979,
+       "n": 822
+      },
+      "no": {
+       "rate": 0,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.779,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.604,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.867,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.755,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 1,
+       "n": 24
+      },
+      "beyond": {
+       "rate": 0.927,
+       "n": 82
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.913,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 1,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 1,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.939,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.143,
+       "n": 28
+      }
+     }
+    }
+   }
+  },
+  "relevance": {
+   "label": "Lexical relevance",
+   "perWindow": {
+    "512": {
+     "evidenceVerbatim": {
+      "rate": 0.435,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.374,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0.372,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0.444,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.481,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.427,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.556,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.429,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.5,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.691,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.679,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.667,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.698,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.761,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.6,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.417,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.758,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.75,
+       "n": 28
+      }
+     }
+    },
+    "2048": {
+     "evidenceVerbatim": {
+      "rate": 0.546,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.511,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0.486,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0.506,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.629,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.524,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.889,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.526,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.813,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.794,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.811,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.733,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.811,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.848,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.6,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.458,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.879,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.929,
+       "n": 28
+      }
+     }
+    },
+    "8192": {
+     "evidenceVerbatim": {
+      "rate": 0.673,
+      "n": 886
+     },
+     "evidenceRepresentedOnly": {
+      "rate": 0,
+      "n": 886
+     },
+     "allEvidenceVerbatim": {
+      "rate": 0.653,
+      "n": 470
+     },
+     "seenByPosition": {
+      "early": {
+       "rate": 0.607,
+       "n": 290
+      },
+      "middle": {
+       "rate": 0.66,
+       "n": 259
+      },
+      "late": {
+       "rate": 0.739,
+       "n": 337
+      }
+     },
+     "seenByRole": {
+      "user": {
+       "rate": 0.655,
+       "n": 832
+      },
+      "assistant": {
+       "rate": 0.944,
+       "n": 54
+      }
+     },
+     "seenByFirstPersonUser": {
+      "yes": {
+       "rate": 0.656,
+       "n": 822
+      },
+      "no": {
+       "rate": 0.891,
+       "n": 64
+      }
+     },
+     "answerStringKept": {
+      "rate": 0.919,
+      "n": 136
+     },
+     "answerStringKeptWhenOnlyInEvidence": {
+      "rate": 0.887,
+      "n": 53
+     },
+     "answerStringByPlace": {
+      "first16": {
+       "rate": 0.867,
+       "n": 30
+      },
+      "beyond": {
+       "rate": 0.934,
+       "n": 106
+      }
+     },
+     "answerStringWhenHolderSummarised": {
+      "first16": {
+       "rate": 0,
+       "n": 0
+      },
+      "beyond": {
+       "rate": 0,
+       "n": 0
+      }
+     },
+     "answerStringByType": {
+      "single-session-user": {
+       "rate": 0.978,
+       "n": 46
+      },
+      "multi-session": {
+       "rate": 0.6,
+       "n": 5
+      },
+      "temporal-reasoning": {
+       "rate": 0.75,
+       "n": 24
+      },
+      "knowledge-update": {
+       "rate": 0.97,
+       "n": 33
+      },
+      "single-session-assistant": {
+       "rate": 0.964,
+       "n": 28
+      }
+     }
+    }
+   }
+  }
+ },
+ "seconds": 1377
+}

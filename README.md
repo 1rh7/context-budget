@@ -44,6 +44,8 @@ They are deliberately simple baselines. No embeddings, no model-written summarie
 
 ### Each strategy has its own blind spot
 
+> **Read with the external check below.** These numbers are for conversations I generated. On LongMemEval (2026-12-19) the blind spots are confirmed, but the order of the strategies is not.
+
 ![Survival by window size, and by phrasing and position](docs/survival.png)
 
 Share of individual facts kept at a 512-token window (conversations average 910 estimated tokens):
@@ -84,9 +86,45 @@ Correct answers out of 60, with 95% Wilson intervals. "Perfect reader" is the sc
 
 My token estimate (1.33 tokens per word plus 4 per message) was within 2% and 4% of the real prompt lengths reported by the two models.
 
+## External check on LongMemEval
+
+Added on 2026-12-19. The plan, with what would count against each claim, was committed before anything was computed: [LONGMEMEVAL_CHECK.md](LONGMEMEVAL_CHECK.md). It covers experiment 1 only (what each strategy keeps). No model is involved.
+
+**Data.** [LongMemEval](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned) (Wu et al., ICLR 2025; MIT licence), "S" setting: 470 questions that have an answer, each with a history of about 493 messages (about 107,000 tokens by this study's estimate) in which the benchmark marks the 886 messages that hold the evidence. The strategies are those of `core.js`. The windows are 512, 2,048 and 8,192 tokens, so every strategy has to drop more than 90% of the history.
+
+Two string measures. *Evidence seen*: the evidence message is still there, verbatim or as a line of a memory block. *Answer string kept*: for the 136 questions whose gold answer appears word for word in an evidence message, that string is still in what the model would receive.
+
+| Strategy | Evidence seen, 512 | 2,048 | 8,192 | Answer string kept, 512 | 2,048 | 8,192 |
+|---|---:|---:|---:|---:|---:|---:|
+| Sliding window | 0% | 1% | 8% | 0% | 3% | 13% |
+| First-sentence summary | 5% | 25% | 91% | 2% | 11% | 34% |
+| Pinned first-person facts | 6% | 27% | 91% | 7% | 32% | 78% |
+| Lexical relevance | 44% | 55% | 67% | 69% | 79% | 92% |
+
+| Claim on generated conversations | On LongMemEval | Verdict |
+|---|---|---|
+| 1. The sliding window loses whatever was said early | Evidence from the first and middle thirds of the history: 0% kept at every window. Even late evidence: 0%, 2% and 21% | holds |
+| 2. The first-sentence summary loses a fact that is not a first sentence | When the evidence message is summarised, the answer string survives in 93% to 100% of cases if it lies in the first 16 words, and in 10% to 19% if it lies beyond (n = 6, 39 and 101). That is above the 10% I had set as the limit | **holds in direction, fails my own criterion** |
+| 3. Pinning first-person statements loses everything else | Evidence said by the assistant (54 messages) or with no first-person sentence: 0% at every window, against 6%, 29% and 98% for first-person user evidence | holds |
+| 4. Lexical relevance only looked best because the options repeated the fact words; with the question alone it collapsed | It keeps the answer string in 69% of questions at 512 tokens. That is under the 90% I had set, so by my criterion the claim is not contradicted. It did not collapse either: it is ten times above the next strategy | **criterion not met, but the warning was overstated** |
+| 5. Order at 512 tokens with a plain question: pinned facts, summary, lexical relevance, sliding window | Lexical relevance 69%, pinned facts 7%, summary 2%, sliding window 0% | **does not hold** |
+
+**What this changes.**
+
+- On real questions, word overlap with the question is by far the best of the four strategies, at every window. In the generated task the question ("Which of these restaurants should I book?") shared no word with the facts once its options were removed. A real question usually names what it is about ("What play did I attend at the local community theater?"). The collapse I reported came from my question, not from the strategy.
+- The two "memory block" strategies do not scale. They were designed for conversations of 900 tokens. Here the block alone exceeds the window, the code drops its oldest lines, and the strategy turns into a sliding window over summaries: at 512 tokens nothing from the first two thirds of the history survives.
+- The blind spot of pinned facts is real but rare in this benchmark: 822 of the 886 evidence messages are first-person statements by the user. What the assistant itself said (54 messages) is lost every time.
+- The summary's blind spot matters more here than in my conversations: the answer lies in the first 16 words of its message in only 30 of the 136 questions.
+
+**Limits of the check.** A kept string is not a correct answer. Measure 2 covers 136 of 470 questions, because many gold answers (computed dates, counts, preferences) never appear word for word; in 83 of the 136 the string also appears somewhere outside the evidence, which is one reason claim 2's figure is not zero. The token count is an estimate. Experiment 2 (do the models then answer correctly) was not repeated: scoring free-text answers needs a judge model, and the benchmark's own judge is a paid API.
+
+**A bug found on the way.** `firstSentence` crashed on an empty message, which the generated conversations never contained. It is fixed in `core.js`; `results/proxy.json` is identical before and after the fix.
+
+Reproduce: download `longmemeval_s_cleaned.json` from the link above into `data/longmemeval/`, then `node --max-old-space-size=6000 experiments/run-longmemeval.mjs` (about 25 minutes; writes `results/longmemeval.json`).
+
 ## Limits
 
-- **Synthetic conversations, one task.** Twelve filler topics, three kinds of fact, three phrasings. Real conversations are messier, and facts get corrected or contradicted.
+- **Synthetic conversations, one task.** Twelve filler topics, three kinds of fact, three phrasings. Real conversations are messier, and facts get corrected or contradicted. The external check above shows what this hid: on real questions the order of the strategies is different.
 - **Small samples.** Sixty conversations per condition give intervals of about ±12 points. Six paired tests per model are reported without correction for multiple comparisons.
 - **Two models, one run each.** Other models, prompts or quantisations may behave differently.
 - **The price is a cue, so "perfect reader" is too pessimistic when the budget is missing.** Restaurants within the budget are all cheaper than the others. On the 300 conversations, picking the cheapest option is right 22% of the time with no fact at all, against the 12.5% the perfect-reader column assumes. qwen3:1.7b rarely picked an over-budget option even without knowing the budget, and its 33% with the question alone is consistent with this cue.
@@ -115,6 +153,8 @@ Then open `index.html` (no build step, no dependencies). Raw answers for every c
 
 ## Corrections
 
+**2026-12-19.** Added the external check on LongMemEval. The order of the strategies found on generated conversations does not hold there, and the warning about lexical relevance was overstated: it came from a question that shared no word with the facts. The original numbers are unchanged and still describe the generated conversations. A crash of `firstSentence` on empty messages was fixed; no earlier result changed.
+
 **2026-12-18.** The limitation on the question-only baseline now gives the measured size of the price cue (22% by picking the cheapest option) and states that the perfect-reader reference is too low when the budget is the missing fact. No number in the tables changed.
 
 ## Related work I am aware of
@@ -127,6 +167,8 @@ This is not a literature review. Two papers shaped how I framed the question: Li
 core.js                 strategies, token estimate, conversation generator (browser + Node)
 experiments/            the three scripts above
 results/                proxy.json, model-*.json (raw), results.js (for the page)
+LONGMEMEVAL_CHECK.md    plan of the external check, written before it was run
+experiments/run-longmemeval.mjs, results/longmemeval.json   the check and its numbers
 index.html, app.js      the page: explorer and figures
 ```
 
